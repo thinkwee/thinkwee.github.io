@@ -4,22 +4,20 @@
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222"><meta name="generator" content="Hexo 8.1.2">
-  <link rel="preload" href="/css/main.css?v=8.29.1" as="style">
-<link rel="preconnect" href="https://fonts.loli.net" crossorigin>
+  <link rel="preload" href="/css/main.css?v=8.29.1-0a605ec7cf" as="style">
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
   <link rel="mask-icon" href="/images/logo.svg" color="#222">
 
-<link rel="stylesheet" href="/css/main.css?v=8.29.1">
+<link rel="stylesheet" href="/css/main.css?v=8.29.1-0a605ec7cf">
 
-<link rel="stylesheet" href="https://fonts.loli.net/css2?family=Noto+Serif+SC:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap&subset=latin,latin-ext">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"thinkwee.top","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"pangu":true,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":true,"duration":50,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js?v=8.29.1" defer></script>
+<link rel="stylesheet" href="/icons/icons.css?v=8.29.1-0a605ec7cf">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"thinkwee.top","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"pangu":true,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js?v=8.29.1-0a605ec7cf" defer></script>
 
     <meta name="description" content="Paper reading on  GNN Pooling Discourse-Aware Summarization Siamese BERT Large Chatbot">
 <meta property="og:type" content="article">
@@ -30,9 +28,6 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://i.mji.rip/2025/07/16/814348a7a047f33afd7b70e437cf6ddb.png">
 <meta property="og:image" content="https://s2.ax1x.com/2020/01/29/1MfDOI.png">
-<meta property="og:image" content="https://s2.ax1x.com/2020/01/29/1MHPr4.png">
-<meta property="og:image" content="https://s2.ax1x.com/2020/01/29/1MfDOI.png">
-<meta property="og:image" content="https://s2.ax1x.com/2020/01/29/1MHPr4.png">
 <meta property="article:published_time" content="2019-12-16T08:07:25.000Z">
 <meta property="article:modified_time" content="2025-07-15T20:39:53.339Z">
 <meta property="article:author" content="Thinkwee">
@@ -52,9 +47,6 @@
 <script class="next-config" data-name="calendar" type="application/json">""</script>
 <title>Paper Reading 4 | Thinkwee's Blog</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-96114782-1"></script>
-  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-96114782-1","only_pageview":false,"measure_protocol_api_secret":null}</script>
-  <script src="/js/third-party/analytics/google-analytics.js?v=8.29.1" defer></script>
 
 
 
@@ -66,21 +58,17 @@
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pangu/7.2.1/pangu.umd.js" integrity="sha256-kRsxecBnwG6mULFPe2E6UKnNm8XfDOuDwCOprjLZuX8=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js?v=8.29.1" defer></script><script src="/js/motion.js?v=8.29.1" defer></script><script src="/js/sidebar.js?v=8.29.1" defer></script><script src="/js/next-boot.js?v=8.29.1" defer></script><script src="/js/bookmark.js?v=8.29.1" defer></script>
+<script src="/js/utils.js?v=8.29.1-0a605ec7cf" defer></script><script src="/js/sidebar.js?v=8.29.1-0a605ec7cf" defer></script><script src="/js/next-boot.js?v=8.29.1-0a605ec7cf" defer></script><script src="/js/bookmark.js?v=8.29.1-0a605ec7cf" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
-<script src="/js/third-party/search/local-search.js?v=8.29.1" defer></script>
-
-  <script class="next-config" data-name="pdf" type="application/json">{"object_url":{"url":"https://cdnjs.cloudflare.com/ajax/libs/pdfobject/2.3.1/pdfobject.min.js","integrity":"sha256-jI72I8ZLVflVOisZIOaLvRew3tyvzeu6aZXFm7P7dEo="},"url":"/lib/pdf/web/viewer.html"}</script>
-  <script src="/js/third-party/tags/pdf.js?v=8.29.1" defer></script>
-
-  <script class="next-config" data-name="mermaid" type="application/json">{"enable":true,"theme":{"light":"default","dark":"dark"},"js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.10.1/mermaid.min.js","integrity":"sha256-BmQmdWDS8X2OTbrwELWK366LV6escyWhHHe0XCTU/Hk="}}</script>
-  <script src="/js/third-party/tags/mermaid.js?v=8.29.1" defer></script>
+<script src="/js/third-party/search/local-search.js?v=8.29.1-0a605ec7cf" defer></script>
 
 
 
 
-  <script src="/js/third-party/addtoany.js?v=8.29.1" defer></script>
+
+
+  <script src="/js/third-party/addtoany.js?v=8.29.1-0a605ec7cf" defer></script>
 
   
   <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
@@ -91,22 +79,20 @@
   
 
   <script class="next-config" data-name="enableMath" type="application/json">true</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","display_overflow":"scroll","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/4.1.3/tex-mml-chtml.js","integrity":"sha256-ihPtDDm7pTmSF9ViEsItlvsrBTsNkz0MOXMchzOwCQw="}}</script>
-<script src="/js/third-party/math/mathjax.js?v=8.29.1" defer></script>
+<script src="/js/third-party/math/mathjax.js?v=8.29.1-0a605ec7cf" defer></script>
 
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/3.0.2/quicklink.umd.js" integrity="sha256-Qo2BTvlsBVXIr5fEHp8xlBpUmkbDINr5cQZeSfMTES8=" crossorigin="anonymous" defer></script>
-  <script class="next-config" data-name="quicklink" type="application/json">{"enable":true,"home":false,"archive":false,"delay":true,"timeout":3000,"priority":true,"url":"https://thinkwee.top/2019/12/16/201912/"}</script>
-  <script src="/js/third-party/quicklink.js?v=8.29.1" defer></script>
 
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
+<link rel="alternate" href="/rss.xml" title="Thinkwee's Blog" type="application/rss+xml">
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
-  <main class="main">
+  <a class="skip-content" href="#main-content">Skip to content</a><main class="main">
     <div class="column">
       <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
   <div class="site-nav-search popup-trigger" aria-label="Search" role="button">
@@ -131,7 +117,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives<span class="badge">56</span></a></li><li class="menu-item menu-item-iagents"><a href="/iagents/" rel="section"><i class="fa fa-robot fa-fw"></i>iAgents</a></li><li class="menu-item menu-item-ddrbench"><a href="https://thinkwee.notion.site/ddrbench" rel="section" target="_blank"><i class="fa-solid fa-user-secret fa-fw"></i>DDRBench</a></li><li class="menu-item menu-item-nover"><a href="https://huggingface.co/spaces/thinkwee/NOVER" rel="section" target="_blank"><i class="fa fa-wind fa-fw"></i>NOVER</a></li><li class="menu-item menu-item-hime"><a href="https://github.com/thinkwee/hime" rel="section" target="_blank"><i class="fa fa-heartbeat fa-fw"></i>HiMe</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives<span class="badge">56</span></a></li><li class="menu-item menu-item-iagents"><a href="https://thinkwee.top/iagents/" rel="section"><i class="fa fa-robot fa-fw"></i>iAgents</a></li><li class="menu-item menu-item-ddrbench"><a href="https://thinkwee.notion.site/ddrbench" rel="section" target="_blank"><i class="fa-solid fa-user-secret fa-fw"></i>DDRBench</a></li><li class="menu-item menu-item-nover"><a href="https://huggingface.co/spaces/thinkwee/NOVER" rel="section" target="_blank"><i class="fa fa-wind fa-fw"></i>NOVER</a></li><li class="menu-item menu-item-hime"><a href="https://github.com/thinkwee/hime" rel="section" target="_blank"><i class="fa fa-heartbeat fa-fw"></i>HiMe</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>Search
         </a>
@@ -221,12 +207,15 @@ Open-Domain Chatbot</span></a></li></ol></div>
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">66</span>
+        <span class="site-state-item-count">64</span>
         <span class="site-state-item-name">tags</span></a>
       </div>
   </nav>
 </div>
   <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="/rss.xml" title="RSS → &#x2F;rss.xml" rel="noopener me"><i class="fa fa-rss fa-fw"></i>RSS</a>
+      </span>
       <span class="links-of-author-item">
         <a href="https://github.com/thinkwee" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;thinkwee" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
       </span>
@@ -251,7 +240,7 @@ Open-Domain Chatbot</span></a></li></ol></div>
 
     </div>
 
-    <div class="main-inner post posts-expand">
+    <div id="main-content" tabindex="-1" class="main-inner post posts-expand">
 
 
   
@@ -341,7 +330,7 @@ Open-Domain Chatbot</span></a></li></ol></div>
     
     
     
-    <div class="post-body" itemprop="articleBody"><p><img loading="lazy" src="https://i.mji.rip/2025/07/16/814348a7a047f33afd7b70e437cf6ddb.png" width="500"/></p>
+    <div class="post-body" itemprop="articleBody"><p><img fetchpriority="high" height="500" src="/img/covers/814348a7a047-1200.webp" srcset="/img/covers/814348a7a047-480.webp 480w, /img/covers/814348a7a047-1200.webp 1200w" sizes="(max-width: 500px) 100vw, 500px" data-zoom-src="https://i.mji.rip/2025/07/16/814348a7a047f33afd7b70e437cf6ddb.png" width="500"/></p>
 <p>Paper reading on</p>
 <ul>
 <li>GNN Pooling</li>
@@ -350,7 +339,7 @@ Open-Domain Chatbot</span></a></li></ol></div>
 <li>Large Chatbot</li>
 </ul>
 <span id="more"></span>
-<button id="langToggle" type="button" aria-controls="en-content zh-content">切换中文</button><script defer src="/js/language-switch.js?v=8.29.1"></script>
+<button id="langToggle" type="button" aria-controls="en-content zh-content">切换中文</button><script defer src="/js/language-switch.js?v=8.29.1-0a605ec7cf"></script>
 <div id="en-content" class="lang-content" lang="en"><h1 id="edge-contraction-pooling-for-graph-neural-networks">Edge
 Contraction Pooling for Graph Neural Networks</h1>
 <ul>
@@ -434,7 +423,7 @@ sentence provides detailed explanation or supplementary information
 about another. The authors argue that document summarization, as a
 discourse-level task, naturally requires discourse information.</p></li>
 <li><p>The authors use attention to learn directed elaborate edges
-between sentences, as shown in the following diagram: <img loading="lazy"
+between sentences, as shown in the following diagram: <img loading="lazy" decoding="async"
 src="https://s2.ax1x.com/2020/01/29/1MfDOI.png"
 alt="1MfDOI.png" /></p></li>
 <li><p>Three components:</p>
@@ -517,7 +506,7 @@ Documents</h1>
 summarization on research paper datasets</li>
 <li>Here, discourse is narrowly defined as sections in research papers,
 essentially a hierarchical attention model built upon the
-pointer-generator, with the following structure: <img loading="lazy"
+pointer-generator, with the following structure: <img loading="lazy" decoding="async"
 src="https://s2.ax1x.com/2020/01/29/1MHPr4.png" alt="1MHPr4.png" /></li>
 <li>Praiseworthy is the authors' provision of two large-scale
 long-document research paper summary datasets, PubMed and arXiv, both
@@ -642,7 +631,7 @@ Summarization</h1>
 decoder的抽取式摘要作为baseline，添加了一个三层attention用来加入篇章信息，这里的篇章信息具体指的是句子级别的elaborate关系，即某一句详细阐述或者补充说明了另一句，作者认为document
 summarization这种篇章级别的任务当然需要篇章信息。</p></li>
 <li><p>作者使用了attention来学习句子之间的elaborate有向边，具体如下图：
-<img loading="lazy" src="https://s2.ax1x.com/2020/01/29/1MfDOI.png"
+<img loading="lazy" decoding="async" src="https://s2.ax1x.com/2020/01/29/1MfDOI.png"
 alt="1MfDOI.png" /></p></li>
 <li><p>三个组件</p>
 <ul>
@@ -708,7 +697,7 @@ Documents</h1>
 <li>NAACL
 2018的一篇论文，依然是考虑了篇章信息，不过是在科研论文数据集上做生成式摘要。</li>
 <li>这里的discourse有些狭义了，指的是科研论文里的每一个section，其实还是一个hierarchical
-attention，作者也直接在pointer-generator上改了，结构如下： <img loading="lazy"
+attention，作者也直接在pointer-generator上改了，结构如下： <img loading="lazy" decoding="async"
 src="https://s2.ax1x.com/2020/01/29/1MHPr4.png" alt="1MHPr4.png" /></li>
 <li>值得称赞的是作者提供了两个大规模长文档的科研论文摘要数据集，pubmed以及arxiv，均达到十万规模即便，平均原文长度达到3000+和4900+，平均摘要长度也过百，是很有价值的超长单文档摘要数据集。</li>
 </ul>
@@ -861,5 +850,17 @@ perplexity。作者将温度设为0.88，采样20句。</li>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
 
-</body>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('div[role="button"], a[role="button"]:not([href])').forEach(control => {
+    control.tabIndex = 0;
+    control.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        control.click();
+      }
+    });
+  });
+});
+</script></body>
 </html>

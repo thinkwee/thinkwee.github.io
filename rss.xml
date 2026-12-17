@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Thinkwee's Blog</title>
+    <link>https://thinkwee.top/</link>
+    <description>Too Stupid to Give Up Thinking</description>
+    <language>en</language>
+    <copyright>All rights reserved 2026, Thinkwee</copyright>
+    <lastBuildDate>Mon, 27 Apr 2026 09:22:37 GMT</lastBuildDate>
+    <generator>Hexo</generator>
+    <atom:link href="https://thinkwee.top/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Lessons from Burning 1.7B tokens: Harnessing Personal Agent</title>
+      <link>https://thinkwee.top/2026/04/26/AgentHarness/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/1b73a417652e-480.webp" width="800"/></p>
+<p>Some practical notes on Agent Harness from building HiMe.</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/LLM/">LLM</category>
+      <category domain="https://thinkwee.top/tags/agent/">agent</category>
+      <category domain="https://thinkwee.top/tags/health/">health</category>
+      <category domain="https://thinkwee.top/tags/LLM/">llm</category>
+      <category domain="https://thinkwee.top/tags/harness/">harness</category>
+      <pubDate>Sun, 26 Apr 2026 01:55:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>HiMe: A Personal Health Agent in the Wild</title>
+      <link>https://thinkwee.top/2026/04/25/HiMe/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/logo-480.webp" width="500"/></p>
+<p>Introducing HiMe: Towards Personal Health Agentic Intelligence.</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/LLM/">LLM</category>
+      <category domain="https://thinkwee.top/tags/agent/">agent</category>
+      <category domain="https://thinkwee.top/tags/health/">health</category>
+      <category domain="https://thinkwee.top/tags/LLM/">llm</category>
+      <category domain="https://thinkwee.top/tags/ios/">ios</category>
+      <category domain="https://thinkwee.top/tags/self-hosted/">self-hosted</category>
+      <pubDate>Sat, 25 Apr 2026 03:46:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>Deep Data Research -- Database as Hunting Ground, LLMs as Hunters</title>
+      <link>https://thinkwee.top/2025/11/30/ddrbench/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/5a6bce13485a-480.webp" width="700"/></p>
+<p>Introducing DDR-Bench. <a
+href="https://arxiv.org/abs/2602.02039"><em>Hunt Instead of Wait:
+Evaluating Deep Data Research on Large Language Models</em></a>.</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/LLM/">LLM</category>
+      <category domain="https://thinkwee.top/tags/agent/">agent</category>
+      <category domain="https://thinkwee.top/tags/LLM/">llm</category>
+      <category domain="https://thinkwee.top/tags/reasoning/">reasoning</category>
+      <category domain="https://thinkwee.top/tags/deep-learning/">deep-learning</category>
+      <pubDate>Sun, 30 Nov 2025 04:08:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>(Welcome) to the Era of Wild</title>
+      <link>https://thinkwee.top/2025/10/05/wild-era/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/0b1adc08119a-359.webp" width="300"/></p>
+<p>Connecting the dots, (welcome) to the era of wild.</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/LLM/">LLM</category>
+      <category domain="https://thinkwee.top/tags/agent/">agent</category>
+      <category domain="https://thinkwee.top/tags/LLM/">llm</category>
+      <category domain="https://thinkwee.top/tags/rl/">rl</category>
+      <category domain="https://thinkwee.top/tags/scaling/">scaling</category>
+      <pubDate>Sun, 05 Oct 2025 10:40:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>Towards General Reasoning</title>
+      <link>https://thinkwee.top/2025/09/13/general-reasoning/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/6afdb2425056-480.webp" width="400"/></p>
+<p>How far have we gone towards general reasoning? How far are we from
+the general reasoning?]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/LLM/">LLM</category>
+      <category domain="https://thinkwee.top/tags/agent/">agent</category>
+      <category domain="https://thinkwee.top/tags/LLM/">llm</category>
+      <category domain="https://thinkwee.top/tags/math/">math</category>
+      <category domain="https://thinkwee.top/tags/reasoning/">reasoning</category>
+      <category domain="https://thinkwee.top/tags/rl/">rl</category>
+      <category domain="https://thinkwee.top/tags/inference/">inference</category>
+      <category domain="https://thinkwee.top/tags/questions/">questions</category>
+      <pubDate>Sat, 13 Sep 2025 02:56:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>Scaling the Environment</title>
+      <link>https://thinkwee.top/2025/07/17/env-matrix/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/2e9daed2f825-480.webp" width="400"/></p>
+<p>What I Talk About When I Talk About Scaling the Environment?]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/LLM/">LLM</category>
+      <category domain="https://thinkwee.top/tags/agent/">agent</category>
+      <category domain="https://thinkwee.top/tags/LLM/">llm</category>
+      <category domain="https://thinkwee.top/tags/rl/">rl</category>
+      <category domain="https://thinkwee.top/tags/scaling/">scaling</category>
+      <pubDate>Thu, 17 Jul 2025 12:50:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>What is the Next Step for Scaling in the Era of RL for LLM?</title>
+      <link>https://thinkwee.top/2025/07/15/next-scaling-202507/</link>
+      <description>
+        <![CDATA[<p><a href="https://imgse.com/i/pV1R7X8"><img
+src="https://s21.ax1x.com/2025/07/16/pV1R7X8.md.webp"
+alt="pV1R7X8.md.webp" /></a></p>
+<p>When the redundant designs we added in the pre-LLM era have been
+deleted by the bitter lesson, we are ready to scale up. In the era of RL
+for LLM, what should be the next scaling up?</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/LLM/">LLM</category>
+      <category domain="https://thinkwee.top/tags/agent/">agent</category>
+      <category domain="https://thinkwee.top/tags/LLM/">llm</category>
+      <category domain="https://thinkwee.top/tags/rl/">rl</category>
+      <category domain="https://thinkwee.top/tags/scaling/">scaling</category>
+      <pubDate>Tue, 15 Jul 2025 09:16:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>LLM Reasoning in 2025</title>
+      <link>https://thinkwee.top/2025/05/30/reasoning-2025-1/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/bf9ca47310c9-480.webp" width="500"/></p>
+<p>What LLM Reasoning be like in the first half of 2025.</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/MyQuestion/">MyQuestion</category>
+      <category domain="https://thinkwee.top/tags/LLM/">llm</category>
+      <category domain="https://thinkwee.top/tags/reasoning/">reasoning</category>
+      <category domain="https://thinkwee.top/tags/inference/">inference</category>
+      <category domain="https://thinkwee.top/tags/questions/">questions</category>
+      <pubDate>Fri, 30 May 2025 10:09:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Some Questions asking Myself 2025.5]</title>
+      <link>https://thinkwee.top/2025/05/21/next-on-llm-2/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/0de1613151fa-480.webp" width="500"/></p>
+<p>The second post on my "some very-personal questions to myself"
+series. It's been over a year since last post and many progress on LLM
+have been made from academic/industry, which partially solves my
+questions. I will introduce these works and ask myself some new
+questions. This post is about Pretrain Ceiling, Second Half, Scaling the
+Environment.</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/MyQuestion/">MyQuestion</category>
+      <category domain="https://thinkwee.top/tags/agent/">agent</category>
+      <category domain="https://thinkwee.top/tags/LLM/">llm</category>
+      <category domain="https://thinkwee.top/tags/math/">math</category>
+      <category domain="https://thinkwee.top/tags/inference/">inference</category>
+      <category domain="https://thinkwee.top/tags/questions/">questions</category>
+      <category domain="https://thinkwee.top/tags/seq2seq/">seq2seq</category>
+      <pubDate>Wed, 21 May 2025 04:36:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Some Questions asking Myself 2024.4]</title>
+      <link>https://thinkwee.top/2024/04/23/next-on-llm/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/122eedc8f2f9-480.webp" width="500"/></p>
+<p>Some very-personal questions, assumptions and predictions on the
+future after the large model era. I hope to keep it a habit for writing
+such future-ask post for every half year to keep me thinking about the
+"next token" in the AI era. This post is about Compression, World Model,
+Agent and Alignment.</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/MyQuestion/">MyQuestion</category>
+      <category domain="https://thinkwee.top/tags/agent/">agent</category>
+      <category domain="https://thinkwee.top/tags/LLM/">llm</category>
+      <category domain="https://thinkwee.top/tags/math/">math</category>
+      <category domain="https://thinkwee.top/tags/inference/">inference</category>
+      <category domain="https://thinkwee.top/tags/questions/">questions</category>
+      <category domain="https://thinkwee.top/tags/seq2seq/">seq2seq</category>
+      <pubDate>Tue, 23 Apr 2024 07:50:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>Multi-agent Reinforcement Learning Notes</title>
+      <link>https://thinkwee.top/2023/07/20/marl/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/598fac8fa369-480.webp" width="500"/></p>
+<p>A simple note on the RL used in single-agent and multi-agent.</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/RL/">RL</category>
+      <category domain="https://thinkwee.top/tags/reinforcement-learning/">reinforcement learning</category>
+      <category domain="https://thinkwee.top/tags/multi-agent/">multi-agent</category>
+      <pubDate>Thu, 20 Jul 2023 03:38:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>Debates between GPTs</title>
+      <link>https://thinkwee.top/2023/06/05/gpt-debate/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/b5a1dc675aad-480.webp" width="500"/></p>
+<ul>
+<li>A webpage based on <a
+href="https://github.com/rockbenben/ChatGPT-Shortcut">ChatGPT-Shortcut</a>
+that shows some interesting debates that took place between GPTs.</li>
+<li>The experience website is <a
+href="https://thinkwee.top/debate/">here</a></li>
+</ul>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/NLP/">NLP</category>
+      <category domain="https://thinkwee.top/tags/LLM/">llm</category>
+      <category domain="https://thinkwee.top/tags/nlp/">nlp</category>
+      <category domain="https://thinkwee.top/tags/GPT/">GPT</category>
+      <pubDate>Mon, 05 Jun 2023 15:08:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>Prompt - Task Reformulation in NLP</title>
+      <link>https://thinkwee.top/2021/05/13/pet/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/ea5f8ed907cd-480.webp" width="500"/></p>
+<ul>
+<li>Record of recent task reconstruction methods based on templates, a
+particularly interesting direction since the appearance of GPT-3. These
+methods typically design prompts for tasks, converting samples and tasks
+into natural language templates, which are then directly input into
+pre-trained language models to generate text, thereby indirectly
+completing the tasks. The construction of prompts standardizes the form
+of downstream tasks and pre-trained tasks (language models), achieving
+good results in few-shot learning. Key papers to read include the
+following nine:
+<ul>
+<li>Early work that converts questions into natural language and uses
+pre-trained language models for answers:
+<ul>
+<li>(Harvard) Commonsense Knowledge Mining from Pretrained Models</li>
+<li>(Heidelberg) Argumentative Relation Classification as Plausibility
+Ranking</li>
+<li>(NVIDIA) Zero-shot Text Classification With Generative Language
+Models</li>
+</ul></li>
+<li>The PET approach, Pattern Exploiting Training:
+<ul>
+<li>(LMU) Exploiting Cloze Questions for Few Shot Text Classification
+and Natural Language Inference</li>
+<li>(LMU) It’s Not Just Size That Matters: Small Language Models Are
+Also Few-Shot Learners</li>
+<li>(UNC) Improving and Simplifying Pattern Exploiting Training</li>
+</ul></li>
+<li>Automatically constructing prompts, Automatically Searching Prompts:
+<ul>
+<li>(UCI, UCB) AUTOPROMPT: Eliciting Knowledge from Language Models with
+Automatically Generated Prompts</li>
+<li>(Princeton, MIT) Making Pre-trained Language Models Better Few-shot
+Learners</li>
+<li>(THU) GPT Understands, Too]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/NLP/">NLP</category>
+      <category domain="https://thinkwee.top/tags/machine-learning/">machine learning</category>
+      <category domain="https://thinkwee.top/tags/nlp/">nlp</category>
+      <category domain="https://thinkwee.top/tags/pretrained-language-model/">pretrained language model</category>
+      <category domain="https://thinkwee.top/tags/pet/">pet</category>
+      <category domain="https://thinkwee.top/tags/few-shot/">few shot</category>
+      <pubDate>Thu, 13 May 2021 11:36:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>Edit-based Text Generation</title>
+      <link>https://thinkwee.top/2021/05/11/text-edit-generation/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/c762f093907f-480.webp" width="500"/></p>
+<ul>
+<li>Record the methods of editing seq2seq in recent years, which have
+the advantages of high efficiency (partially autoregressive or
+non-autoregressive decoding) and less data hungry (small output
+vocabulary) for tasks with the same language input and output and minor
+changes (error correction, simplification, summarization).</li>
+<li>Mainly read five papers, sorted by their publication date on arXiv:
+<ul>
+<li>(LevT, Facebook) Levenshtein Transformer</li>
+<li>(Huawei) EditNTS: An Neural Programmer-Interpreter Model for
+Sentence Simplification through Explicit Editing</li>
+<li>(LaserTagger, Google) Encode, Tag, Realize: High-Precision Text
+Editing</li>
+<li>(PIE) Parallel Iterative Edit Models for Local Sequence
+Transduction</li>
+<li>(Google) Felix: Flexible Text Editing Through Tagging and
+Insertion</li>
+</ul></li>
+</ul>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/NLP/">NLP</category>
+      <category domain="https://thinkwee.top/tags/math/">math</category>
+      <category domain="https://thinkwee.top/tags/machine-learning/">machine learning</category>
+      <category domain="https://thinkwee.top/tags/theory/">theory</category>
+      <category domain="https://thinkwee.top/tags/nlp/">nlp</category>
+      <category domain="https://thinkwee.top/tags/seq2seq/">seq2seq</category>
+      <pubDate>Tue, 11 May 2021 07:45:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>Note for VC Dimension</title>
+      <link>https://thinkwee.top/2020/05/15/vc-dimension/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/abd4e74033f7-480.webp" width="500"/></p>
+<p>A brief review of the VC dimension. All discussions are based on the
+simple case of binary classification.</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/ML/">ML</category>
+      <category domain="https://thinkwee.top/tags/math/">math</category>
+      <category domain="https://thinkwee.top/tags/machine-learning/">machine learning</category>
+      <category domain="https://thinkwee.top/tags/statistical-learning/">statistical learning</category>
+      <category domain="https://thinkwee.top/tags/vc-dimension/">vc dimension</category>
+      <pubDate>Fri, 15 May 2020 08:58:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>Notes for NLP with Graph-Structured Representations</title>
+      <link>https://thinkwee.top/2020/04/05/graph-doc-thesis/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/39f4cd2114b7-480.webp" width="500"/></p>
+<p>Read Dr. Bang Liu’s paper Natural Language Processing and Text Mining
+with Graph-Structured Representations from the University of Alberta and
+take some notes.</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/ML/">ML</category>
+      <category domain="https://thinkwee.top/tags/math/">math</category>
+      <category domain="https://thinkwee.top/tags/gnn/">gnn</category>
+      <category domain="https://thinkwee.top/tags/graph/">graph</category>
+      <pubDate>Sun, 05 Apr 2020 13:22:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>Study Notes for CS224w</title>
+      <link>https://thinkwee.top/2020/03/30/cs224w/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/3c5661a8e291-480.webp" width="500"/></p>
+<p>Study notes for Stanford CS224W: Machine Learning with Graphs by Jure
+Leskovec.</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/ML/">ML</category>
+      <category domain="https://thinkwee.top/tags/math/">math</category>
+      <category domain="https://thinkwee.top/tags/gnn/">gnn</category>
+      <category domain="https://thinkwee.top/tags/graph/">graph</category>
+      <pubDate>Mon, 30 Mar 2020 01:21:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>CLSciSumm summary</title>
+      <link>https://thinkwee.top/2020/03/27/clscisumm/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/2f67b4f7fae3-480.webp" width="500"/></p>
+<p>A brief note on the CLSciSumm Workshop that the CIST lab participated
+in, the main focus is on methods. The experiments are analysised in
+detail in papers. Papers:</p>
+<ul>
+<li><a href="http://ceur-ws.org/Vol-1610/paper18.pdf">2016</a></li>
+<li><a
+href="http://ceur-ws.org/Vol-2002/cistclscisumm2017.pdf">2017</a></li>
+<li><a href="http://ceur-ws.org/Vol-2132/paper8.pdf">2018</a></li>
+<li><a href="http://ceur-ws.org/Vol-2414/paper20.pdf">2019</a></li>
+</ul>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/NLP/">NLP</category>
+      <category domain="https://thinkwee.top/tags/natural-language-processing/">natural language processing</category>
+      <category domain="https://thinkwee.top/tags/machine-learning/">machine learning</category>
+      <category domain="https://thinkwee.top/tags/workshop/">workshop</category>
+      <pubDate>Fri, 27 Mar 2020 06:04:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>Incremental Decoding</title>
+      <link>https://thinkwee.top/2020/03/17/incremental-decoding/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/6fa1d7f38e6b-480.webp" width="500"/></p>
+<p>Record the incremental decoding processing of parallel decoding
+models such as CNN seq2seq and Transformer in the inference phase in
+Fairseq.</p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/NLP/">NLP</category>
+      <category domain="https://thinkwee.top/tags/math/">math</category>
+      <category domain="https://thinkwee.top/tags/inference/">inference</category>
+      <category domain="https://thinkwee.top/tags/seq2seq/">seq2seq</category>
+      <pubDate>Tue, 17 Mar 2020 07:27:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>BERTology</title>
+      <link>https://thinkwee.top/2020/03/02/bertology/</link>
+      <description>
+        <![CDATA[<p><img src="https://thinkwee.top/img/covers/22e242412590-480.webp" width="500"/></p>
+<p>note for <a href="https://arxiv.org/pdf/2002.12327.pdf">A Primer in
+BERTology: What we know about how BERT works</a></p>]]>
+      </description>
+      <author>Thinkwee</author>
+      <category domain="https://thinkwee.top/categories/NLP/">NLP</category>
+      <category domain="https://thinkwee.top/tags/deep-learning/">deep learning</category>
+      <category domain="https://thinkwee.top/tags/natural-language-processing/">natural language processing</category>
+      <category domain="https://thinkwee.top/tags/bert/">bert</category>
+      <pubDate>Mon, 02 Mar 2020 08:40:55 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

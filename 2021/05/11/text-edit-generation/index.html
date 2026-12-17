@@ -4,22 +4,20 @@
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222"><meta name="generator" content="Hexo 8.1.2">
-  <link rel="preload" href="/css/main.css?v=8.29.1" as="style">
-<link rel="preconnect" href="https://fonts.loli.net" crossorigin>
+  <link rel="preload" href="/css/main.css?v=8.29.1-0a605ec7cf" as="style">
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
   <link rel="mask-icon" href="/images/logo.svg" color="#222">
 
-<link rel="stylesheet" href="/css/main.css?v=8.29.1">
+<link rel="stylesheet" href="/css/main.css?v=8.29.1-0a605ec7cf">
 
-<link rel="stylesheet" href="https://fonts.loli.net/css2?family=Noto+Serif+SC:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap&subset=latin,latin-ext">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"thinkwee.top","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"pangu":true,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":true,"duration":50,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js?v=8.29.1" defer></script>
+<link rel="stylesheet" href="/icons/icons.css?v=8.29.1-0a605ec7cf">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"thinkwee.top","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"pangu":true,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js?v=8.29.1-0a605ec7cf" defer></script>
 
     <meta name="description" content="Record the methods of editing seq2seq in recent years, which have the advantages of high efficiency (partially autoregressive or non-autoregressive decoding) and less data hungry (small output vocab">
 <meta property="og:type" content="article">
@@ -29,20 +27,6 @@
 <meta property="og:description" content="Record the methods of editing seq2seq in recent years, which have the advantages of high efficiency (partially autoregressive or non-autoregressive decoding) and less data hungry (small output vocab">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://i.mji.rip/2025/07/16/c762f093907fbcdae6c6077555cb0552.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/11/gaoEPx.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/12/gdTVa9.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/12/gdxc0x.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/12/gwZarT.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/12/gwZ5IH.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/12/gwKovR.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/12/gwMHzj.md.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/11/gaoEPx.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/12/gdTVa9.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/12/gdxc0x.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/12/gwZarT.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/12/gwZ5IH.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/12/gwKovR.png">
-<meta property="og:image" content="https://z3.ax1x.com/2021/05/12/gwMHzj.md.png">
 <meta property="article:published_time" content="2021-05-11T07:45:26.000Z">
 <meta property="article:modified_time" content="2025-07-15T17:13:47.684Z">
 <meta property="article:author" content="Thinkwee">
@@ -63,9 +47,6 @@
 <script class="next-config" data-name="calendar" type="application/json">""</script>
 <title>Edit-based Text Generation | Thinkwee's Blog</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-96114782-1"></script>
-  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-96114782-1","only_pageview":false,"measure_protocol_api_secret":null}</script>
-  <script src="/js/third-party/analytics/google-analytics.js?v=8.29.1" defer></script>
 
 
 
@@ -77,21 +58,17 @@
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pangu/7.2.1/pangu.umd.js" integrity="sha256-kRsxecBnwG6mULFPe2E6UKnNm8XfDOuDwCOprjLZuX8=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js?v=8.29.1" defer></script><script src="/js/motion.js?v=8.29.1" defer></script><script src="/js/sidebar.js?v=8.29.1" defer></script><script src="/js/next-boot.js?v=8.29.1" defer></script><script src="/js/bookmark.js?v=8.29.1" defer></script>
+<script src="/js/utils.js?v=8.29.1-0a605ec7cf" defer></script><script src="/js/sidebar.js?v=8.29.1-0a605ec7cf" defer></script><script src="/js/next-boot.js?v=8.29.1-0a605ec7cf" defer></script><script src="/js/bookmark.js?v=8.29.1-0a605ec7cf" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
-<script src="/js/third-party/search/local-search.js?v=8.29.1" defer></script>
-
-  <script class="next-config" data-name="pdf" type="application/json">{"object_url":{"url":"https://cdnjs.cloudflare.com/ajax/libs/pdfobject/2.3.1/pdfobject.min.js","integrity":"sha256-jI72I8ZLVflVOisZIOaLvRew3tyvzeu6aZXFm7P7dEo="},"url":"/lib/pdf/web/viewer.html"}</script>
-  <script src="/js/third-party/tags/pdf.js?v=8.29.1" defer></script>
-
-  <script class="next-config" data-name="mermaid" type="application/json">{"enable":true,"theme":{"light":"default","dark":"dark"},"js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.10.1/mermaid.min.js","integrity":"sha256-BmQmdWDS8X2OTbrwELWK366LV6escyWhHHe0XCTU/Hk="}}</script>
-  <script src="/js/third-party/tags/mermaid.js?v=8.29.1" defer></script>
+<script src="/js/third-party/search/local-search.js?v=8.29.1-0a605ec7cf" defer></script>
 
 
 
 
-  <script src="/js/third-party/addtoany.js?v=8.29.1" defer></script>
+
+
+  <script src="/js/third-party/addtoany.js?v=8.29.1-0a605ec7cf" defer></script>
 
   
   <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
@@ -102,22 +79,20 @@
   
 
   <script class="next-config" data-name="enableMath" type="application/json">true</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","display_overflow":"scroll","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/4.1.3/tex-mml-chtml.js","integrity":"sha256-ihPtDDm7pTmSF9ViEsItlvsrBTsNkz0MOXMchzOwCQw="}}</script>
-<script src="/js/third-party/math/mathjax.js?v=8.29.1" defer></script>
+<script src="/js/third-party/math/mathjax.js?v=8.29.1-0a605ec7cf" defer></script>
 
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/3.0.2/quicklink.umd.js" integrity="sha256-Qo2BTvlsBVXIr5fEHp8xlBpUmkbDINr5cQZeSfMTES8=" crossorigin="anonymous" defer></script>
-  <script class="next-config" data-name="quicklink" type="application/json">{"enable":true,"home":false,"archive":false,"delay":true,"timeout":3000,"priority":true,"url":"https://thinkwee.top/2021/05/11/text-edit-generation/"}</script>
-  <script src="/js/third-party/quicklink.js?v=8.29.1" defer></script>
 
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
+<link rel="alternate" href="/rss.xml" title="Thinkwee's Blog" type="application/rss+xml">
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
-  <main class="main">
+  <a class="skip-content" href="#main-content">Skip to content</a><main class="main">
     <div class="column">
       <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
   <div class="site-nav-search popup-trigger" aria-label="Search" role="button">
@@ -142,7 +117,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives<span class="badge">56</span></a></li><li class="menu-item menu-item-iagents"><a href="/iagents/" rel="section"><i class="fa fa-robot fa-fw"></i>iAgents</a></li><li class="menu-item menu-item-ddrbench"><a href="https://thinkwee.notion.site/ddrbench" rel="section" target="_blank"><i class="fa-solid fa-user-secret fa-fw"></i>DDRBench</a></li><li class="menu-item menu-item-nover"><a href="https://huggingface.co/spaces/thinkwee/NOVER" rel="section" target="_blank"><i class="fa fa-wind fa-fw"></i>NOVER</a></li><li class="menu-item menu-item-hime"><a href="https://github.com/thinkwee/hime" rel="section" target="_blank"><i class="fa fa-heartbeat fa-fw"></i>HiMe</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives<span class="badge">56</span></a></li><li class="menu-item menu-item-iagents"><a href="https://thinkwee.top/iagents/" rel="section"><i class="fa fa-robot fa-fw"></i>iAgents</a></li><li class="menu-item menu-item-ddrbench"><a href="https://thinkwee.notion.site/ddrbench" rel="section" target="_blank"><i class="fa-solid fa-user-secret fa-fw"></i>DDRBench</a></li><li class="menu-item menu-item-nover"><a href="https://huggingface.co/spaces/thinkwee/NOVER" rel="section" target="_blank"><i class="fa fa-wind fa-fw"></i>NOVER</a></li><li class="menu-item menu-item-hime"><a href="https://github.com/thinkwee/hime" rel="section" target="_blank"><i class="fa fa-heartbeat fa-fw"></i>HiMe</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>Search
         </a>
@@ -218,12 +193,15 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">66</span>
+        <span class="site-state-item-count">64</span>
         <span class="site-state-item-name">tags</span></a>
       </div>
   </nav>
 </div>
   <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="/rss.xml" title="RSS → &#x2F;rss.xml" rel="noopener me"><i class="fa fa-rss fa-fw"></i>RSS</a>
+      </span>
       <span class="links-of-author-item">
         <a href="https://github.com/thinkwee" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;thinkwee" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
       </span>
@@ -248,7 +226,7 @@
 
     </div>
 
-    <div class="main-inner post posts-expand">
+    <div id="main-content" tabindex="-1" class="main-inner post posts-expand">
 
 
   
@@ -338,7 +316,7 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><p><img loading="lazy" src="https://i.mji.rip/2025/07/16/c762f093907fbcdae6c6077555cb0552.png" width="500"/></p>
+    <div class="post-body" itemprop="articleBody"><p><img fetchpriority="high" height="500" src="/img/covers/c762f093907f-1200.webp" srcset="/img/covers/c762f093907f-480.webp 480w, /img/covers/c762f093907f-1200.webp 1200w" sizes="(max-width: 500px) 100vw, 500px" data-zoom-src="https://i.mji.rip/2025/07/16/c762f093907fbcdae6c6077555cb0552.png" width="500"/></p>
 <ul>
 <li>Record the methods of editing seq2seq in recent years, which have
 the advantages of high efficiency (partially autoregressive or
@@ -359,7 +337,7 @@ Insertion</li>
 </ul></li>
 </ul>
 <span id="more"></span>
-<button id="langToggle" type="button" aria-controls="en-content zh-content">切换中文</button><script defer src="/js/language-switch.js?v=8.29.1"></script>
+<button id="langToggle" type="button" aria-controls="en-content zh-content">切换中文</button><script defer src="/js/language-switch.js?v=8.29.1-0a605ec7cf"></script>
 <div id="en-content" class="lang-content" lang="en"><h1 id="levenshtein-transformer">Levenshtein Transformer</h1>
 <ul>
 <li>Contributions
@@ -492,7 +470,7 @@ the model’s own operations to also serve as perturbations.</li>
 </table>
 <p>The authors use probabilities to choose the operations for
 constructing data, as shown in the diagram below:</p>
-<p><a target="_blank" rel="noopener" href="https://imgtu.com/i/gaoEPx"><img loading="lazy"
+<p><a target="_blank" rel="noopener" href="https://imgtu.com/i/gaoEPx"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/11/gaoEPx.png"
 alt="gaoEPx.png" /></a></p>
 <ul>
@@ -588,7 +566,7 @@ position, generating a sequence of editing operations; and an additional
 <em>interpreter</em> that executes these operations to generate the
 edited sentence. The interpreter also includes a simple LSTM that
 aggregates the contextual information of the edited sentence. <a
-target="_blank" rel="noopener" href="https://imgtu.com/i/gdTVa9"><img loading="lazy"
+target="_blank" rel="noopener" href="https://imgtu.com/i/gdTVa9"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/12/gdTVa9.png"
 alt="gdTVa9.png" /></a></p></li>
 <li><p>Three key points to note:</p>
@@ -673,7 +651,7 @@ public datasets, the top 500 phrases cover 85% of the data.</li>
 <li><strong>Constructing the Label Sequence</strong>: This is done using
 a greedy approach, matching the shortest phrase to insert for each word,
 without the need for dynamic programming. <a
-target="_blank" rel="noopener" href="https://imgtu.com/i/gdxc0x"><img loading="lazy"
+target="_blank" rel="noopener" href="https://imgtu.com/i/gdxc0x"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/12/gdxc0x.png" alt="gdxc0x.png" /></a>
 This approach may sometimes result in cases where no edits are made,
 which are then filtered out from the training set. The authors argue
@@ -753,13 +731,13 @@ the current word's h during the calculation.</li>
 <li>a represents insertion information, where the current word is masked
 and replaced by M, and the positional embedding p is replaced by the
 average positional embedding of neighboring tokens. <a
-target="_blank" rel="noopener" href="https://imgtu.com/i/gwZarT"><img loading="lazy"
+target="_blank" rel="noopener" href="https://imgtu.com/i/gwZarT"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/12/gwZarT.png"
 alt="gwZarT.png" /></a></li>
 <li>Afterward, the three types of information are used to compute the
 probabilities for different operations, which are then normalized. CARDT
 represents the operations: copy (retain), insert, replace, delete, and
-morphological transformation. <a target="_blank" rel="noopener" href="https://imgtu.com/i/gwZ5IH"><img loading="lazy"
+morphological transformation. <a target="_blank" rel="noopener" href="https://imgtu.com/i/gwZ5IH"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/12/gwZ5IH.png"
 alt="gwZ5IH.png" /></a></li>
 <li>The first term in the formula is the score for each editing
@@ -790,7 +768,7 @@ reordering, inserting placeholders; second, a masked language model
 <ul>
 <li>Flexible editing, suitable for various text generation tasks.</li>
 <li>Efficient utilization of pre-trained models like BERT.</li>
-<li>Efficient inference. <a target="_blank" rel="noopener" href="https://imgtu.com/i/gwKovR"><img loading="lazy"
+<li>Efficient inference. <a target="_blank" rel="noopener" href="https://imgtu.com/i/gwKovR"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/12/gwKovR.png"
 alt="gwKovR.png" /></a></li>
 </ul></li>
@@ -800,7 +778,7 @@ tagging model, and <em>y^m</em> represents the intermediate sequence
 after inserting special tokens (REPL, MASK) based on the editing
 operation sequence. This intermediate sequence is then fed to the MLM to
 predict the words that need to be inserted, resulting in the final
-prediction. <a target="_blank" rel="noopener" href="https://imgtu.com/i/gwMHzj"><img loading="lazy"
+prediction. <a target="_blank" rel="noopener" href="https://imgtu.com/i/gwMHzj"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/12/gwMHzj.md.png"
 alt="gwMHzj.md.png" /></a></li>
 <li>Two points to note:
@@ -1014,7 +992,7 @@ policy，实际上就是让模型自己的操作也作为扰动操作</li>
 </tbody>
 </table>
 <p>这里作者使用概率来选择各个操作构造数据，示意图如下： <a
-target="_blank" rel="noopener" href="https://imgtu.com/i/gaoEPx"><img loading="lazy"
+target="_blank" rel="noopener" href="https://imgtu.com/i/gaoEPx"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/11/gaoEPx.png"
 alt="gaoEPx.png" /></a></p>
 <ul>
@@ -1055,7 +1033,7 @@ exit就能取得较好效果，相比取用第六层，BLEU降低0.4，换来加
 <li>提出了一个句子简化模型，显式地执行三类操作：插入、删除、保留</li>
 <li>与LevT不同的是，EditNTS依然是自回归的，并没有同时对整句操作，并且在预测操作时引入了更多的信息</li>
 <li>模型包含两部分：基于LSTM的seq2seq作为programmer，预测每个token位置的操作，产生编辑操作序列；以及一个额外的interpreter来执行操作生成编辑后的句子，这个interpreter还包含一个简单的LSTM来汇总编辑后句子的上下文信息
-<a target="_blank" rel="noopener" href="https://imgtu.com/i/gdTVa9"><img loading="lazy"
+<a target="_blank" rel="noopener" href="https://imgtu.com/i/gdTVa9"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/12/gdTVa9.png"
 alt="gdTVa9.png" /></a></li>
 <li>值得注意的有三点：
@@ -1103,7 +1081,7 @@ vocabulary得到，P和B组合得到标签，因此标签总共有2V种。可以
 vocabulary构建：构建词典是一个组合优化问题，一方面我们希望这个词典尽可能小，另一方面我们希望这个词袋能够覆盖最多的编辑情况，完美的解决该问题是NP-hard的，作者采用了另外一种方式。对每个训练文本对，通过动态规划求出最长公共子序列，用目标序列减去最长公共子序列就得到了需要添加的phrase，之后对phrase按照出现频次排序，取top
 k，在公开数据集上top 500就能覆盖85%的数据。</li>
 <li>构建标注序列：直接见伪算法，这里不需要动态规划，而是采取了一种贪心的方式，逐字匹配，找最短phrase插入
-<a target="_blank" rel="noopener" href="https://imgtu.com/i/gdxc0x"><img loading="lazy"
+<a target="_blank" rel="noopener" href="https://imgtu.com/i/gdxc0x"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/12/gdxc0x.png" alt="gdxc0x.png" /></a>
 这样可能会出现不能编辑的情况，这种情况就从训练集中筛去，作者认为这样也可以看成是一种降噪。</li>
 <li>根据预测结果编辑句子：就是直接操作，可能根据下游任务预测出特别的标签进行任务相关的操作。作者认为将编辑操作模块化出来比直接端到端要更灵活。</li>
@@ -1140,11 +1118,11 @@ embedding</li>
 <li>h即原始BERT信息，包含词和位置信息</li>
 <li>r即替换信息，只不过把当前位置的词mask掉，用M替代，且计算注意力时不查询当前位置的h</li>
 <li>a即插入信息，只不过把当前位置的词mask掉，用M替代，且p替换为相邻位置p的平均
-<a target="_blank" rel="noopener" href="https://imgtu.com/i/gwZarT"><img loading="lazy"
+<a target="_blank" rel="noopener" href="https://imgtu.com/i/gwZarT"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/12/gwZarT.png"
 alt="gwZarT.png" /></a></li>
 <li>之后利用三类信息来分别计算不同操作的概率，并归一化，CARDT分别代表复制（保留）、插入、替换、删除、词形变换
-<a target="_blank" rel="noopener" href="https://imgtu.com/i/gwZ5IH"><img loading="lazy"
+<a target="_blank" rel="noopener" href="https://imgtu.com/i/gwZ5IH"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/12/gwZ5IH.png"
 alt="gwZ5IH.png" /></a></li>
 <li>上式第一项是每一项编辑操作的得分；第二项是保留当前词的得分，删除和替换不得分，其余的则用当前词embedding
@@ -1166,13 +1144,13 @@ w；第三项是新词带来的影响，只有替换和插入有。</li>
 <ul>
 <li>灵活的编辑，适合多种文本生成任务</li>
 <li>充分利用BERT等预训练模型</li>
-<li>高效推断 <a target="_blank" rel="noopener" href="https://imgtu.com/i/gwKovR"><img loading="lazy"
+<li>高效推断 <a target="_blank" rel="noopener" href="https://imgtu.com/i/gwKovR"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/12/gwKovR.png"
 alt="gwKovR.png" /></a></li>
 </ul></li>
 <li>下图可以清晰的表示出Felix的标签设计，其中<em>y<sup>t<em>是tagging模型需要预测出的编辑操作序列，</em>y</sup>m</em>是根据编辑操作序列，添加相关special
 token(REPL,MASK)之后的中间状态序列，中间状态序列直接喂给MLM来预测需要插入的词，最终得到Pred里的结果</li>
-<li><a target="_blank" rel="noopener" href="https://imgtu.com/i/gwMHzj"><img loading="lazy"
+<li><a target="_blank" rel="noopener" href="https://imgtu.com/i/gwMHzj"><img loading="lazy" decoding="async"
 src="https://z3.ax1x.com/2021/05/12/gwMHzj.md.png"
 alt="gwMHzj.md.png" /></a></li>
 <li>这里需要注意两点：
@@ -1290,8 +1268,8 @@ style="text-align: center;">句子融合、机器翻译后处理、摘要、文�
 
     <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/machine-learning/" rel="tag"># machine learning</a>
               <a href="/tags/math/" rel="tag"># math</a>
+              <a href="/tags/machine-learning/" rel="tag"># machine learning</a>
               <a href="/tags/theory/" rel="tag"># theory</a>
               <a href="/tags/nlp/" rel="tag"># nlp</a>
               <a href="/tags/seq2seq/" rel="tag"># seq2seq</a>
@@ -1382,5 +1360,17 @@ style="text-align: center;">句子融合、机器翻译后处理、摘要、文�
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
 
-</body>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('div[role="button"], a[role="button"]:not([href])').forEach(control => {
+    control.tabIndex = 0;
+    control.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        control.click();
+      }
+    });
+  });
+});
+</script></body>
 </html>
