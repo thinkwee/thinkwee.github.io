@@ -82,12 +82,12 @@ the general reasoning?]]>
       </description>
       <author>Thinkwee</author>
       <category domain="https://thinkwee.top/categories/LLM/">LLM</category>
+      <category domain="https://thinkwee.top/tags/math/">math</category>
       <category domain="https://thinkwee.top/tags/agent/">agent</category>
       <category domain="https://thinkwee.top/tags/LLM/">llm</category>
-      <category domain="https://thinkwee.top/tags/math/">math</category>
       <category domain="https://thinkwee.top/tags/reasoning/">reasoning</category>
-      <category domain="https://thinkwee.top/tags/rl/">rl</category>
       <category domain="https://thinkwee.top/tags/inference/">inference</category>
+      <category domain="https://thinkwee.top/tags/rl/">rl</category>
       <category domain="https://thinkwee.top/tags/questions/">questions</category>
       <pubDate>Sat, 13 Sep 2025 02:56:16 GMT</pubDate>
     </item>
@@ -154,9 +154,9 @@ Environment.</p>]]>
       </description>
       <author>Thinkwee</author>
       <category domain="https://thinkwee.top/categories/MyQuestion/">MyQuestion</category>
+      <category domain="https://thinkwee.top/tags/math/">math</category>
       <category domain="https://thinkwee.top/tags/agent/">agent</category>
       <category domain="https://thinkwee.top/tags/LLM/">llm</category>
-      <category domain="https://thinkwee.top/tags/math/">math</category>
       <category domain="https://thinkwee.top/tags/inference/">inference</category>
       <category domain="https://thinkwee.top/tags/questions/">questions</category>
       <category domain="https://thinkwee.top/tags/seq2seq/">seq2seq</category>
@@ -175,9 +175,9 @@ Agent and Alignment.</p>]]>
       </description>
       <author>Thinkwee</author>
       <category domain="https://thinkwee.top/categories/MyQuestion/">MyQuestion</category>
+      <category domain="https://thinkwee.top/tags/math/">math</category>
       <category domain="https://thinkwee.top/tags/agent/">agent</category>
       <category domain="https://thinkwee.top/tags/LLM/">llm</category>
-      <category domain="https://thinkwee.top/tags/math/">math</category>
       <category domain="https://thinkwee.top/tags/inference/">inference</category>
       <category domain="https://thinkwee.top/tags/questions/">questions</category>
       <category domain="https://thinkwee.top/tags/seq2seq/">seq2seq</category>
@@ -255,7 +255,10 @@ Also Few-Shot Learners</li>
 Automatically Generated Prompts</li>
 <li>(Princeton, MIT) Making Pre-trained Language Models Better Few-shot
 Learners</li>
-<li>(THU) GPT Understands, Too]]>
+<li>(THU) GPT Understands, Too</li>
+</ul></li>
+</ul></li>
+</ul>]]>
       </description>
       <author>Thinkwee</author>
       <category domain="https://thinkwee.top/categories/NLP/">NLP</category>

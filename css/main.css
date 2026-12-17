@@ -1332,7 +1332,7 @@ pre code {
     transition: all 0.2s ease-in-out;
   }
   .links-of-author a::before {
-    background: #f4f;
+    background: #de9aff;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3044,5 +3044,36 @@ h6) {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+.post-body {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  text-align: start;
+}
+.posts-expand .post-title {
+  line-height: 1.35;
+  text-wrap: balance;
+}
+.posts-expand .post-meta-container {
+  line-height: 1.6;
+}
+@media (min-width: 992px) {
+  .post-body {
+    font-size: 1.1875rem;
+  }
+  .posts-expand .post-block {
+    padding-block: 26px;
+  }
+  .posts-expand .post-header {
+    margin-bottom: 24px;
+  }
+  .index .post-button {
+    margin-top: 20px;
+  }
+}
+@media (max-width: 991px) {
+  .posts-expand .post-header {
+    margin-bottom: 14px !important;
   }
 }
