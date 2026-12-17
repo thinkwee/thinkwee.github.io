@@ -43,3 +43,29 @@ body, .site-title, .post-body, .post-title, .post-body :is(h1,h2,h3,h4,h5,h6)
     animation-iteration-count: 1 !important
     transition-duration: 0.01ms !important
     scroll-behavior: auto !important
+
+.post-body
+  font-size: 1.0625rem
+  line-height: 1.8
+  text-align: start
+
+.posts-expand .post-title
+  line-height: 1.35
+  text-wrap: balance
+
+.posts-expand .post-meta-container
+  line-height: 1.6
+
+@media (min-width: 992px)
+  .post-body
+    font-size: 1.1875rem
+  .posts-expand .post-block
+    padding-block: 26px
+  .posts-expand .post-header
+    margin-bottom: 24px
+  .index .post-button
+    margin-top: 20px
+
+@media (max-width: 991px)
+  .posts-expand .post-header
+    margin-bottom: 14px !important

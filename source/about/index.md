@@ -486,15 +486,17 @@ html: true
     }
     .news-item:hover::before { color: #6699FF; }
     .news-date {
-        font-size: 13px;
-        color: #888;
+        font-size: 0.9375rem;
+        color: #666;
         font-family: inherit;
         font-variant-numeric: tabular-nums;
         white-space: nowrap;
     }
     .news-content {
         color: #555;
-        font-size: 14px;
+        font-size: min(1em, 1.125rem);
+        line-height: 1.65;
+        overflow-wrap: anywhere;
         text-align: left;
     }
     .news-content a {
