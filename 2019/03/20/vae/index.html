@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222"><meta name="generator" content="Hexo 8.1.2">
+  <link rel="preload" href="/css/main.css?v=8.29.1" as="style">
 <link rel="preconnect" href="https://fonts.loli.net" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
@@ -11,14 +12,14 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
   <link rel="mask-icon" href="/images/logo.svg" color="#222">
 
-<link rel="stylesheet" href="/css/main.css?v=8.27.0">
+<link rel="stylesheet" href="/css/main.css?v=8.29.1">
 
 <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Noto+Serif+SC:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap&subset=latin,latin-ext">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"thinkwee.top","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.27.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500}},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"lazyload":true,"pangu":true,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":true,"duration":50,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js?v=8.27.0" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"thinkwee.top","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"pangu":true,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":true,"duration":50,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js?v=8.29.1" defer></script>
 
     <meta name="description" content="Variational Autoencoder Learning Notes Reference Article:  Auto-Encoding Variational Bayes Daniel Daza, The Variational Autoencoder Sūshén&#39;s VAE series  On VAE, the original paper and the two blogs">
 <meta property="og:type" content="article">
@@ -60,7 +61,7 @@
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-96114782-1"></script>
   <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-96114782-1","only_pageview":false,"measure_protocol_api_secret":null}</script>
-  <script src="/js/third-party/analytics/google-analytics.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/analytics/google-analytics.js?v=8.29.1" defer></script>
 
 
 
@@ -70,25 +71,23 @@
 
 
   
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/lozad.js/1.16.0/lozad.min.js" integrity="sha256-mOFREFhqmHeQbXpK2lp4nA3qooVgACfh88fpJftLBbc=" crossorigin="anonymous" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/pangu/7.2.0/pangu.umd.js" integrity="sha256-JnmRRnJK7DC6RQJbAJb6AXOM9OmWzS6z8eYultk/48Y=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js?v=8.27.0" defer></script><script src="/js/motion.js?v=8.27.0" defer></script><script src="/js/sidebar.js?v=8.27.0" defer></script><script src="/js/next-boot.js?v=8.27.0" defer></script><script src="/js/bookmark.js?v=8.27.0" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pangu/7.2.1/pangu.umd.js" integrity="sha256-kRsxecBnwG6mULFPe2E6UKnNm8XfDOuDwCOprjLZuX8=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js?v=8.29.1" defer></script><script src="/js/motion.js?v=8.29.1" defer></script><script src="/js/sidebar.js?v=8.29.1" defer></script><script src="/js/next-boot.js?v=8.29.1" defer></script><script src="/js/bookmark.js?v=8.29.1" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
-<script src="/js/third-party/search/local-search.js?v=8.27.0" defer></script>
+<script src="/js/third-party/search/local-search.js?v=8.29.1" defer></script>
 
   <script class="next-config" data-name="pdf" type="application/json">{"object_url":{"url":"https://cdnjs.cloudflare.com/ajax/libs/pdfobject/2.3.1/pdfobject.min.js","integrity":"sha256-jI72I8ZLVflVOisZIOaLvRew3tyvzeu6aZXFm7P7dEo="},"url":"/lib/pdf/web/viewer.html"}</script>
-  <script src="/js/third-party/tags/pdf.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/tags/pdf.js?v=8.29.1" defer></script>
 
   <script class="next-config" data-name="mermaid" type="application/json">{"enable":true,"theme":{"light":"default","dark":"dark"},"js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.10.1/mermaid.min.js","integrity":"sha256-BmQmdWDS8X2OTbrwELWK366LV6escyWhHHe0XCTU/Hk="}}</script>
-  <script src="/js/third-party/tags/mermaid.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/tags/mermaid.js?v=8.29.1" defer></script>
 
 
 
 
-  <script src="/js/third-party/addtoany.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/addtoany.js?v=8.29.1" defer></script>
 
   
   <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
@@ -98,18 +97,18 @@
 
   
 
-  <script class="next-config" data-name="enableMath" type="application/json">true</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js","integrity":"sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI="}}</script>
-<script src="/js/third-party/math/mathjax.js?v=8.27.0" defer></script>
+  <script class="next-config" data-name="enableMath" type="application/json">true</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","display_overflow":"scroll","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/4.1.3/tex-mml-chtml.js","integrity":"sha256-ihPtDDm7pTmSF9ViEsItlvsrBTsNkz0MOXMchzOwCQw="}}</script>
+<script src="/js/third-party/math/mathjax.js?v=8.29.1" defer></script>
 
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/3.0.1/quicklink.umd.js" integrity="sha256-44BednzIpUeQJcY8qtLyarFu0UCCTbgmWOvaoehiFQQ=" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/3.0.2/quicklink.umd.js" integrity="sha256-Qo2BTvlsBVXIr5fEHp8xlBpUmkbDINr5cQZeSfMTES8=" crossorigin="anonymous" defer></script>
   <script class="next-config" data-name="quicklink" type="application/json">{"enable":true,"home":false,"archive":false,"delay":true,"timeout":3000,"priority":true,"url":"https://thinkwee.top/2019/03/20/vae/"}</script>
-  <script src="/js/third-party/quicklink.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/quicklink.js?v=8.29.1" defer></script>
 
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
-<!-- hexo injector head_end start --><script>(function() {function calculateHeight(element) {let height = 0;const items = element.children;for (let i = 0; i < items.length; i++) {height += items[i].offsetHeight || 25;const child = items[i].querySelector(".nav-child");if (child && child.style.display !== "none") {height += calculateHeight(child);}}return height;}function generateToc(lang, container) {const content = document.getElementById(lang + "-content");if (!content) return;const headers = Array.from(content.querySelectorAll("h1, h2, h3, h4, h5, h6"));if (headers.length === 0) return;const ol = document.createElement("ol");ol.className = "nav";let currentLevel = 1;let currentOl = ol;let stack = [ol];let counters = [0, 0, 0, 0, 0, 0];headers.forEach((header, index) => {const level = parseInt(header.tagName[1]);counters[level - 1]++;for (let i = level; i < 6; i++) counters[i] = 0;const li = document.createElement("li");li.className = "nav-item nav-level-" + level;if (level === 1 && index === 0) {li.classList.add("active", "active-current");}const link = document.createElement("a");link.className = "nav-link";if (level === 1 && index === 0) link.classList.add("active");link.href = "#" + header.id;const numSpan = document.createElement("span");numSpan.className = "nav-number";numSpan.textContent = counters.slice(0, level).filter(n => n > 0).join(".");const textSpan = document.createElement("span");textSpan.className = "nav-text";textSpan.textContent = header.textContent;link.appendChild(numSpan);link.appendChild(document.createTextNode(" "));link.appendChild(textSpan);li.appendChild(link);if (level > currentLevel) {const newOl = document.createElement("ol");newOl.className = "nav-child";if (currentLevel === 1) {newOl.style.display = "block";stack[currentLevel - 1].lastElementChild.classList.add("active");}stack[currentLevel - 1].lastElementChild.appendChild(newOl);stack[level - 1] = newOl;currentOl = newOl;} else if (level < currentLevel) {currentOl = stack[level - 1];}currentOl.appendChild(li);currentLevel = level;});container.appendChild(ol);setTimeout(() => {const navHeight = calculateHeight(ol);ol.style.setProperty("--height", navHeight + "px");const navChilds = ol.getElementsByClassName("nav-child");Array.from(navChilds).forEach(child => {if (child.style.display === "block") {const childHeight = calculateHeight(child);child.style.setProperty("--height", childHeight + "px");}});}, 0);return ol;}function updateActiveHeading() {const activeLang = document.getElementById("en-content").style.display === "block" ? "en" : "zh";const content = document.getElementById(activeLang + "-content");const toc = document.getElementById(activeLang + "-toc");if (!content || !toc) return;const headers = Array.from(content.querySelectorAll("h1, h2, h3, h4, h5, h6"));const scrollPos = window.scrollY + window.innerHeight / 3;let activeHeader = null;for (let i = headers.length - 1; i >= 0; i--) {const header = headers[i];const headerTop = header.getBoundingClientRect().top + window.scrollY;if (headerTop <= scrollPos) {activeHeader = header;break;}}const links = toc.getElementsByClassName("nav-link");Array.from(links).forEach(link => {link.classList.remove("active");const parentLi = link.parentElement;if (parentLi) {parentLi.classList.remove("active", "active-current");}});if (activeHeader) {const activeLink = toc.querySelector(`a[href="#${activeHeader.id}"]`);if (activeLink) {activeLink.classList.add("active");let parent = activeLink.parentElement;while (parent && parent.classList) {if (parent.classList.contains("nav-item")) {parent.classList.add("active");if (parent.classList.contains("nav-level-1")) {parent.classList.add("active-current");}}parent = parent.parentElement;}}}}function initTippy() {document.querySelectorAll(".refplus-num").forEach((ref) => {if (ref._tippy) {ref._tippy.destroy();}let refid = ref.firstChild.href.replace(location.origin+location.pathname,"");let refel = document.querySelector(refid);if (!refel) return;let refnum = refel.dataset.num;let ref_content = refel.innerText.replace(`[${refnum}]`,"");tippy(ref, {content: ref_content,});});}function initToc() {const originalToc = document.querySelector(".post-toc-wrap");if (!originalToc || !document.getElementById("langToggle")) return;const tocContainer = document.createElement("div");tocContainer.className = "post-toc-wrap sidebar-panel sidebar-panel-active";const enToc = document.createElement("div");enToc.id = "en-toc";enToc.className = "post-toc motion-element";enToc.style.display = "block";const zhToc = document.createElement("div");zhToc.id = "zh-toc";zhToc.className = "post-toc motion-element";zhToc.style.display = "none";generateToc("en", enToc);generateToc("zh", zhToc);tocContainer.appendChild(enToc);tocContainer.appendChild(zhToc);originalToc.parentNode.replaceChild(tocContainer, originalToc);window.addEventListener("scroll", updateActiveHeading);setTimeout(updateActiveHeading, 0);}window.toggleLanguage = function() {const enContent = document.getElementById("en-content");const zhContent = document.getElementById("zh-content");const enToc = document.getElementById("en-toc");const zhToc = document.getElementById("zh-toc");const button = document.getElementById("langToggle");if (!enContent || !zhContent || !enToc || !zhToc || !button) return;const isEnglish = enContent.style.display === "block";enContent.style.display = isEnglish ? "none" : "block";zhContent.style.display = isEnglish ? "block" : "none";enToc.style.display = isEnglish ? "none" : "block";zhToc.style.display = isEnglish ? "block" : "none";button.querySelector(".button-text").textContent = isEnglish ? "Switch to English" : "切换中文";setTimeout(updateActiveHeading, 0);setTimeout(initTippy, 100);};document.addEventListener("DOMContentLoaded", function() {initToc();setTimeout(initTippy, 3000);});})();</script><style>.post-toc { transition: all 0.2s ease-in-out; }.post-toc .nav { padding-left: 0; }.post-toc .nav-child { padding-left: 1em; }.post-toc .nav-item { line-height: 1.8; }.post-toc .nav-link { color: #555; }.post-toc .nav-link:hover { color: #222; }.post-toc .nav-link.active { color: #fc6423; }.post-toc .active > .nav-link { color: #fc6423; }.post-toc .active-current > .nav-link { color: #fc6423; }</style><!-- hexo injector head_end end --></head>
+</head>
 
 <body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
   <div class="headband"></div>
@@ -117,12 +116,8 @@
   <main class="main">
     <div class="column">
       <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="Toggle navigation bar" role="button">
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-    </div>
+  <div class="site-nav-search popup-trigger" aria-label="Search" role="button">
+      <i class="fa fa-search fa-fw fa-lg"></i>
   </div>
 
   <div class="site-meta">
@@ -135,10 +130,8 @@
       <p class="site-subtitle" itemprop="description">Too Stupid to Give Up Thinking</p>
   </div>
 
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger" aria-label="Search" role="button">
-        <i class="fa fa-search fa-fw fa-lg"></i>
-    </div>
+  <div class="site-nav-toggle" aria-label="Toggle navigation bar" role="button">
+      <i class="fa fa-ellipsis fa-fw fa-lg"></i>
   </div>
 </div>
 
@@ -155,7 +148,8 @@
 
 
 
-  <div class="search-pop-overlay">
+  
+  <template id="search-popup-template"><div class="search-pop-overlay">
     <div class="popup search-popup">
       <div class="search-header">
         <span class="search-icon">
@@ -176,7 +170,7 @@
         </div>
       </div>
     </div>
-  </div>
+  </div></template>
 
 </header>
         
@@ -322,7 +316,7 @@ Bayesian</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" hre
     <span class="post-meta-break"></span>
     <span class="post-meta-item" title="Word count in article">
       <span class="post-meta-item-icon">
-        <i class="far fa-file-word"></i>
+        <i class="far fa-file-lines"></i>
       </span>
       <span class="post-meta-item-text">Word count in article: </span>
       <span>17k</span>
@@ -342,7 +336,7 @@ Bayesian</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" hre
     
     
     
-    <div class="post-body" itemprop="articleBody"><p><img data-src="https://i.mji.rip/2025/07/16/86c202d0b5712f432526beca2939166e.png" width="500"/></p>
+    <div class="post-body" itemprop="articleBody"><p><img loading="lazy" src="https://i.mji.rip/2025/07/16/86c202d0b5712f432526beca2939166e.png" width="500"/></p>
 <ul>
 <li><p>Variational Autoencoder Learning Notes</p></li>
 <li><p>Reference Article:</p>
@@ -359,8 +353,8 @@ go through it myself. If anyone reads this blog, I recommend reading
 these three reference sources first</p></li>
 </ul>
 <span id="more"></span>
-<style>.lang-content {width: 100%;overflow: hidden;}.lang-content:not(:first-child) {display: none;}</style><div style="text-align: right; margin: 0 0 20px auto; max-width: 200px;"><button id="langToggle" onclick="toggleLanguage()" class="lang-switch-btn" style="width: 100%;padding: 10px 20px;border-radius: 8px;border: 2px solid #2c3e50;background-color: #fff;cursor: pointer;color: #2c3e50;font-size: 15px;transition: all 0.3s ease;display: flex;align-items: center;justify-content: center;gap: 8px;box-shadow: 0 2px 4px rgba(0,0,0,0.1);"><span class="button-text">切换中文</span></button></div>
-<div id="en-content" class="lang-content" style="display: block;"><h1 id="directly-view-the-network-structure">Directly view the network
+<button id="langToggle" type="button" aria-controls="en-content zh-content">切换中文</button><script defer src="/js/language-switch.js?v=8.29.1"></script>
+<div id="en-content" class="lang-content" lang="en"><h1 id="directly-view-the-network-structure">Directly view the network
 structure</h1>
 <ul>
 <li>Variational autoencoders use variational inference, but because the
@@ -526,7 +520,8 @@ divergence regularization term.</li>
 Bayesian</h1>
 <ul>
 <li><p>The entire decoder section can be regarded as a generative model,
-with its probability graph being: <img data-src="https://s2.ax1x.com/2019/03/20/AKu5FA.png"
+with its probability graph being: <img loading="lazy"
+src="https://s2.ax1x.com/2019/03/20/AKu5FA.png"
 alt="AKu5FA.png" /></p></li>
 <li><p><span class="math inline">\(z\)</span> is the encoding, <span
 class="math inline">\(\theta\)</span> is the decoder parameters we hope
@@ -612,7 +607,8 @@ class="math inline">\(z \sim q(z|x,\phi)\)</span> , and then calculating
 the mean to find the expectation, where the reparameterization technique
 mentioned above is applied.</p></li>
 <li><p>At this point, the entire probabilistic graphical model,
-including the inference part, becomes <img data-src="https://s2.ax1x.com/2019/03/20/AKuhod.png"
+including the inference part, becomes <img loading="lazy"
+src="https://s2.ax1x.com/2019/03/20/AKuhod.png"
 alt="AKuhod.png" /></p></li>
 <li><p>Process: Obtain the observation x -&gt; Obtain samples of z
 through reparameterization -&gt; Input the samples of z into the target
@@ -666,13 +662,17 @@ ELBO = - reconstruction loss - regularization term
 </ul>
 <h1 id="effect">Effect</h1>
 <ul>
-<li>Reconstruction Effect on the MNIST Dataset <img data-src="https://s2.ax1x.com/2019/03/20/AKufdH.png" alt="AKufdH.png" /></li>
-<li>The effect obtained from variance disturbance <img data-src="https://s2.ax1x.com/2019/03/20/AKuWee.png" alt="AKuWee.png" /></li>
-<li>The effect of mean perturbation <img data-src="https://s2.ax1x.com/2019/03/20/AKu2LD.png" alt="AKu2LD.png" /></li>
-<li>Interpolation results for 4 and 9 <img data-src="https://s2.ax1x.com/2019/03/20/AKuIJI.png" alt="AKuIJI.png" /></li>
+<li>Reconstruction Effect on the MNIST Dataset <img loading="lazy"
+src="https://s2.ax1x.com/2019/03/20/AKufdH.png" alt="AKufdH.png" /></li>
+<li>The effect obtained from variance disturbance <img loading="lazy"
+src="https://s2.ax1x.com/2019/03/20/AKuWee.png" alt="AKuWee.png" /></li>
+<li>The effect of mean perturbation <img loading="lazy"
+src="https://s2.ax1x.com/2019/03/20/AKu2LD.png" alt="AKu2LD.png" /></li>
+<li>Interpolation results for 4 and 9 <img loading="lazy"
+src="https://s2.ax1x.com/2019/03/20/AKuIJI.png" alt="AKuIJI.png" /></li>
 </ul>
 </div>
-<div id="zh-content" class="lang-content" style="display: none;"><h1 id="直接看网络结构">直接看网络结构</h1>
+<div id="zh-content" class="lang-content" lang="zh"><h1 id="直接看网络结构">直接看网络结构</h1>
 <ul>
 <li>变分自编码器用了变分推断，但是因为其中的参数估计部分用的是神经网络的梯度下降方法，因此可以直接画出其网络结构——实际上我们称其为自编码器，也是因为其结构上和自编码器有许多相通之处，如果不从贝叶斯的角度出发，甚至可以将VAE直接看成一类特殊的自编码器。</li>
 <li>以原论文的mnist实验为例，我们直接看VAE的网络结构，之后再一般化模型并解释细节：
@@ -749,7 +749,8 @@ class="math inline">\(\mu\)</span>相差很大，它将不同类输入（准确�
 </ul>
 <h1 id="变分自编码贝叶斯">变分自编码贝叶斯</h1>
 <ul>
-<li><p>整个解码器部分我们可以看成一个生成模型，其概率图为： <img data-src="https://s2.ax1x.com/2019/03/20/AKu5FA.png"
+<li><p>整个解码器部分我们可以看成一个生成模型，其概率图为： <img loading="lazy"
+src="https://s2.ax1x.com/2019/03/20/AKu5FA.png"
 alt="AKu5FA.png" /></p></li>
 <li><p><span class="math inline">\(z\)</span>即编码，<span
 class="math inline">\(\theta\)</span>是我们希望得到的解码器参数，控制解码器从编码中解码出（生成出）<span
@@ -811,7 +812,8 @@ p(x|z,\theta)]\)</span>求期望，用的是蒙特卡罗方法，即从<span
 class="math inline">\(z \sim q(z|x,\phi)\)</span>中采样多个<span
 class="math inline">\(z\)</span>，再求均值求期望，这里用到了上面说到的reparameterization技巧。</p></li>
 <li><p>此时整个概率图模型，加上推断部分，变成了 <a
-target="_blank" rel="noopener" href="https://imgchr.com/i/AKuhod"><img data-src="https://s2.ax1x.com/2019/03/20/AKuhod.png"
+target="_blank" rel="noopener" href="https://imgchr.com/i/AKuhod"><img loading="lazy"
+src="https://s2.ax1x.com/2019/03/20/AKuhod.png"
 alt="AKuhod.png" /></a></p></li>
 <li><p>流程：得到观测量x-&gt;通过reparameterization得到z的样本-&gt;将z的样本带入目标函数（ELBO）求导-&gt;梯度下降，更新参数<span
 class="math inline">\(\theta\)</span>和<span
@@ -854,13 +856,17 @@ ELBO = -重构误差损失-正则惩罚
 </ul>
 <h1 id="效果">效果</h1>
 <ul>
-<li>在mnist数据集上的重构效果 <a target="_blank" rel="noopener" href="https://imgchr.com/i/AKufdH"><img data-src="https://s2.ax1x.com/2019/03/20/AKufdH.png"
+<li>在mnist数据集上的重构效果 <a target="_blank" rel="noopener" href="https://imgchr.com/i/AKufdH"><img loading="lazy"
+src="https://s2.ax1x.com/2019/03/20/AKufdH.png"
 alt="AKufdH.png" /></a></li>
-<li>对方差扰动得到的效果 <a target="_blank" rel="noopener" href="https://imgchr.com/i/AKuWee"><img data-src="https://s2.ax1x.com/2019/03/20/AKuWee.png"
+<li>对方差扰动得到的效果 <a target="_blank" rel="noopener" href="https://imgchr.com/i/AKuWee"><img loading="lazy"
+src="https://s2.ax1x.com/2019/03/20/AKuWee.png"
 alt="AKuWee.png" /></a></li>
-<li>对均值扰动得到的效果 <a target="_blank" rel="noopener" href="https://imgchr.com/i/AKu2LD"><img data-src="https://s2.ax1x.com/2019/03/20/AKu2LD.png"
+<li>对均值扰动得到的效果 <a target="_blank" rel="noopener" href="https://imgchr.com/i/AKu2LD"><img loading="lazy"
+src="https://s2.ax1x.com/2019/03/20/AKu2LD.png"
 alt="AKu2LD.png" /></a></li>
-<li>对4和9进行插值的结果 <a target="_blank" rel="noopener" href="https://imgchr.com/i/AKuIJI"><img data-src="https://s2.ax1x.com/2019/03/20/AKuIJI.png"
+<li>对4和9进行插值的结果 <a target="_blank" rel="noopener" href="https://imgchr.com/i/AKuIJI"><img loading="lazy"
+src="https://s2.ax1x.com/2019/03/20/AKuIJI.png"
 alt="AKuIJI.png" /></a></li>
 </ul>
 </div>
@@ -928,8 +934,7 @@ alt="AKuIJI.png" /></a></li>
   <footer class="footer">
     <div class="footer-inner">
 
-  <div class="beian"><a href="https://beian.miit.gov.cn/" rel="noopener" target="_blank">ICP/IP地址/域名信息备案管理系统 </a>
-      <img src="http://www.beian.gov.cn/img/new/gongan.png" alt=""><a href="https://beian.mps.gov.cn/#/query/webSearch?code=%E4%BA%ACICP%E5%A4%872023015408%E5%8F%B7" rel="noopener" target="_blank">京ICP备2023015408号 </a>
+  <div class="beian"><a href="https://beian.miit.gov.cn/" rel="noopener" target="_blank">京ICP备2023015408号 </a>
   </div>
   <div class="copyright">
     &copy; 2017 – 
@@ -950,7 +955,7 @@ alt="AKuIJI.png" /></a></li>
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
-    <span title="Reading time total">17:40</span>
+    <span title="Reading time total">17:36</span>
   </span>
 </div>
 <div class="busuanzi-count">
@@ -967,7 +972,6 @@ alt="AKuIJI.png" /></a></li>
     <span class="toggle-line"></span>
     <span class="toggle-line"></span>
   </div>
-  <div class="sidebar-dimmer"></div>
   <div class="back-to-top" role="button" aria-label="Back to top">
     <i class="fa fa-arrow-up fa-lg"></i>
     <span>0%</span>

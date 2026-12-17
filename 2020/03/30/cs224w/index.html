@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222"><meta name="generator" content="Hexo 8.1.2">
+  <link rel="preload" href="/css/main.css?v=8.29.1" as="style">
 <link rel="preconnect" href="https://fonts.loli.net" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
@@ -11,14 +12,14 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
   <link rel="mask-icon" href="/images/logo.svg" color="#222">
 
-<link rel="stylesheet" href="/css/main.css?v=8.27.0">
+<link rel="stylesheet" href="/css/main.css?v=8.29.1">
 
 <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Noto+Serif+SC:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap&subset=latin,latin-ext">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"thinkwee.top","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.27.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500}},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"lazyload":true,"pangu":true,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":true,"duration":50,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js?v=8.27.0" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"thinkwee.top","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"pangu":true,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":true,"duration":50,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js?v=8.29.1" defer></script>
 
     <meta name="description" content="Study notes for Stanford CS224W: Machine Learning with Graphs by Jure Leskovec.">
 <meta property="og:type" content="article">
@@ -67,7 +68,7 @@
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-96114782-1"></script>
   <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-96114782-1","only_pageview":false,"measure_protocol_api_secret":null}</script>
-  <script src="/js/third-party/analytics/google-analytics.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/analytics/google-analytics.js?v=8.29.1" defer></script>
 
 
 
@@ -77,25 +78,23 @@
 
 
   
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/lozad.js/1.16.0/lozad.min.js" integrity="sha256-mOFREFhqmHeQbXpK2lp4nA3qooVgACfh88fpJftLBbc=" crossorigin="anonymous" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/pangu/7.2.0/pangu.umd.js" integrity="sha256-JnmRRnJK7DC6RQJbAJb6AXOM9OmWzS6z8eYultk/48Y=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js?v=8.27.0" defer></script><script src="/js/motion.js?v=8.27.0" defer></script><script src="/js/sidebar.js?v=8.27.0" defer></script><script src="/js/next-boot.js?v=8.27.0" defer></script><script src="/js/bookmark.js?v=8.27.0" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pangu/7.2.1/pangu.umd.js" integrity="sha256-kRsxecBnwG6mULFPe2E6UKnNm8XfDOuDwCOprjLZuX8=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js?v=8.29.1" defer></script><script src="/js/motion.js?v=8.29.1" defer></script><script src="/js/sidebar.js?v=8.29.1" defer></script><script src="/js/next-boot.js?v=8.29.1" defer></script><script src="/js/bookmark.js?v=8.29.1" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
-<script src="/js/third-party/search/local-search.js?v=8.27.0" defer></script>
+<script src="/js/third-party/search/local-search.js?v=8.29.1" defer></script>
 
   <script class="next-config" data-name="pdf" type="application/json">{"object_url":{"url":"https://cdnjs.cloudflare.com/ajax/libs/pdfobject/2.3.1/pdfobject.min.js","integrity":"sha256-jI72I8ZLVflVOisZIOaLvRew3tyvzeu6aZXFm7P7dEo="},"url":"/lib/pdf/web/viewer.html"}</script>
-  <script src="/js/third-party/tags/pdf.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/tags/pdf.js?v=8.29.1" defer></script>
 
   <script class="next-config" data-name="mermaid" type="application/json">{"enable":true,"theme":{"light":"default","dark":"dark"},"js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.10.1/mermaid.min.js","integrity":"sha256-BmQmdWDS8X2OTbrwELWK366LV6escyWhHHe0XCTU/Hk="}}</script>
-  <script src="/js/third-party/tags/mermaid.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/tags/mermaid.js?v=8.29.1" defer></script>
 
 
 
 
-  <script src="/js/third-party/addtoany.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/addtoany.js?v=8.29.1" defer></script>
 
   
   <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
@@ -105,18 +104,18 @@
 
   
 
-  <script class="next-config" data-name="enableMath" type="application/json">true</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js","integrity":"sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI="}}</script>
-<script src="/js/third-party/math/mathjax.js?v=8.27.0" defer></script>
+  <script class="next-config" data-name="enableMath" type="application/json">true</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","display_overflow":"scroll","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/4.1.3/tex-mml-chtml.js","integrity":"sha256-ihPtDDm7pTmSF9ViEsItlvsrBTsNkz0MOXMchzOwCQw="}}</script>
+<script src="/js/third-party/math/mathjax.js?v=8.29.1" defer></script>
 
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/3.0.1/quicklink.umd.js" integrity="sha256-44BednzIpUeQJcY8qtLyarFu0UCCTbgmWOvaoehiFQQ=" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/3.0.2/quicklink.umd.js" integrity="sha256-Qo2BTvlsBVXIr5fEHp8xlBpUmkbDINr5cQZeSfMTES8=" crossorigin="anonymous" defer></script>
   <script class="next-config" data-name="quicklink" type="application/json">{"enable":true,"home":false,"archive":false,"delay":true,"timeout":3000,"priority":true,"url":"https://thinkwee.top/2020/03/30/cs224w/"}</script>
-  <script src="/js/third-party/quicklink.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/quicklink.js?v=8.29.1" defer></script>
 
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
-<!-- hexo injector head_end start --><script>(function() {function calculateHeight(element) {let height = 0;const items = element.children;for (let i = 0; i < items.length; i++) {height += items[i].offsetHeight || 25;const child = items[i].querySelector(".nav-child");if (child && child.style.display !== "none") {height += calculateHeight(child);}}return height;}function generateToc(lang, container) {const content = document.getElementById(lang + "-content");if (!content) return;const headers = Array.from(content.querySelectorAll("h1, h2, h3, h4, h5, h6"));if (headers.length === 0) return;const ol = document.createElement("ol");ol.className = "nav";let currentLevel = 1;let currentOl = ol;let stack = [ol];let counters = [0, 0, 0, 0, 0, 0];headers.forEach((header, index) => {const level = parseInt(header.tagName[1]);counters[level - 1]++;for (let i = level; i < 6; i++) counters[i] = 0;const li = document.createElement("li");li.className = "nav-item nav-level-" + level;if (level === 1 && index === 0) {li.classList.add("active", "active-current");}const link = document.createElement("a");link.className = "nav-link";if (level === 1 && index === 0) link.classList.add("active");link.href = "#" + header.id;const numSpan = document.createElement("span");numSpan.className = "nav-number";numSpan.textContent = counters.slice(0, level).filter(n => n > 0).join(".");const textSpan = document.createElement("span");textSpan.className = "nav-text";textSpan.textContent = header.textContent;link.appendChild(numSpan);link.appendChild(document.createTextNode(" "));link.appendChild(textSpan);li.appendChild(link);if (level > currentLevel) {const newOl = document.createElement("ol");newOl.className = "nav-child";if (currentLevel === 1) {newOl.style.display = "block";stack[currentLevel - 1].lastElementChild.classList.add("active");}stack[currentLevel - 1].lastElementChild.appendChild(newOl);stack[level - 1] = newOl;currentOl = newOl;} else if (level < currentLevel) {currentOl = stack[level - 1];}currentOl.appendChild(li);currentLevel = level;});container.appendChild(ol);setTimeout(() => {const navHeight = calculateHeight(ol);ol.style.setProperty("--height", navHeight + "px");const navChilds = ol.getElementsByClassName("nav-child");Array.from(navChilds).forEach(child => {if (child.style.display === "block") {const childHeight = calculateHeight(child);child.style.setProperty("--height", childHeight + "px");}});}, 0);return ol;}function updateActiveHeading() {const activeLang = document.getElementById("en-content").style.display === "block" ? "en" : "zh";const content = document.getElementById(activeLang + "-content");const toc = document.getElementById(activeLang + "-toc");if (!content || !toc) return;const headers = Array.from(content.querySelectorAll("h1, h2, h3, h4, h5, h6"));const scrollPos = window.scrollY + window.innerHeight / 3;let activeHeader = null;for (let i = headers.length - 1; i >= 0; i--) {const header = headers[i];const headerTop = header.getBoundingClientRect().top + window.scrollY;if (headerTop <= scrollPos) {activeHeader = header;break;}}const links = toc.getElementsByClassName("nav-link");Array.from(links).forEach(link => {link.classList.remove("active");const parentLi = link.parentElement;if (parentLi) {parentLi.classList.remove("active", "active-current");}});if (activeHeader) {const activeLink = toc.querySelector(`a[href="#${activeHeader.id}"]`);if (activeLink) {activeLink.classList.add("active");let parent = activeLink.parentElement;while (parent && parent.classList) {if (parent.classList.contains("nav-item")) {parent.classList.add("active");if (parent.classList.contains("nav-level-1")) {parent.classList.add("active-current");}}parent = parent.parentElement;}}}}function initTippy() {document.querySelectorAll(".refplus-num").forEach((ref) => {if (ref._tippy) {ref._tippy.destroy();}let refid = ref.firstChild.href.replace(location.origin+location.pathname,"");let refel = document.querySelector(refid);if (!refel) return;let refnum = refel.dataset.num;let ref_content = refel.innerText.replace(`[${refnum}]`,"");tippy(ref, {content: ref_content,});});}function initToc() {const originalToc = document.querySelector(".post-toc-wrap");if (!originalToc || !document.getElementById("langToggle")) return;const tocContainer = document.createElement("div");tocContainer.className = "post-toc-wrap sidebar-panel sidebar-panel-active";const enToc = document.createElement("div");enToc.id = "en-toc";enToc.className = "post-toc motion-element";enToc.style.display = "block";const zhToc = document.createElement("div");zhToc.id = "zh-toc";zhToc.className = "post-toc motion-element";zhToc.style.display = "none";generateToc("en", enToc);generateToc("zh", zhToc);tocContainer.appendChild(enToc);tocContainer.appendChild(zhToc);originalToc.parentNode.replaceChild(tocContainer, originalToc);window.addEventListener("scroll", updateActiveHeading);setTimeout(updateActiveHeading, 0);}window.toggleLanguage = function() {const enContent = document.getElementById("en-content");const zhContent = document.getElementById("zh-content");const enToc = document.getElementById("en-toc");const zhToc = document.getElementById("zh-toc");const button = document.getElementById("langToggle");if (!enContent || !zhContent || !enToc || !zhToc || !button) return;const isEnglish = enContent.style.display === "block";enContent.style.display = isEnglish ? "none" : "block";zhContent.style.display = isEnglish ? "block" : "none";enToc.style.display = isEnglish ? "none" : "block";zhToc.style.display = isEnglish ? "block" : "none";button.querySelector(".button-text").textContent = isEnglish ? "Switch to English" : "切换中文";setTimeout(updateActiveHeading, 0);setTimeout(initTippy, 100);};document.addEventListener("DOMContentLoaded", function() {initToc();setTimeout(initTippy, 3000);});})();</script><style>.post-toc { transition: all 0.2s ease-in-out; }.post-toc .nav { padding-left: 0; }.post-toc .nav-child { padding-left: 1em; }.post-toc .nav-item { line-height: 1.8; }.post-toc .nav-link { color: #555; }.post-toc .nav-link:hover { color: #222; }.post-toc .nav-link.active { color: #fc6423; }.post-toc .active > .nav-link { color: #fc6423; }.post-toc .active-current > .nav-link { color: #fc6423; }</style><!-- hexo injector head_end end --></head>
+</head>
 
 <body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
   <div class="headband"></div>
@@ -124,12 +123,8 @@
   <main class="main">
     <div class="column">
       <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="Toggle navigation bar" role="button">
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-    </div>
+  <div class="site-nav-search popup-trigger" aria-label="Search" role="button">
+      <i class="fa fa-search fa-fw fa-lg"></i>
   </div>
 
   <div class="site-meta">
@@ -142,10 +137,8 @@
       <p class="site-subtitle" itemprop="description">Too Stupid to Give Up Thinking</p>
   </div>
 
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger" aria-label="Search" role="button">
-        <i class="fa fa-search fa-fw fa-lg"></i>
-    </div>
+  <div class="site-nav-toggle" aria-label="Toggle navigation bar" role="button">
+      <i class="fa fa-ellipsis fa-fw fa-lg"></i>
   </div>
 </div>
 
@@ -162,7 +155,8 @@
 
 
 
-  <div class="search-pop-overlay">
+  
+  <template id="search-popup-template"><div class="search-pop-overlay">
     <div class="popup search-popup">
       <div class="search-header">
         <span class="search-icon">
@@ -183,7 +177,7 @@
         </div>
       </div>
     </div>
-  </div>
+  </div></template>
 
 </header>
         
@@ -331,7 +325,7 @@ Learning</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" hre
     <span class="post-meta-break"></span>
     <span class="post-meta-item" title="Word count in article">
       <span class="post-meta-item-icon">
-        <i class="far fa-file-word"></i>
+        <i class="far fa-file-lines"></i>
       </span>
       <span class="post-meta-item-text">Word count in article: </span>
       <span>15k</span>
@@ -351,12 +345,12 @@ Learning</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" hre
     
     
     
-    <div class="post-body" itemprop="articleBody"><p><img data-src="https://i.mji.rip/2025/07/16/3c5661a8e29179a9b49020309941090c.png" width="500"/></p>
+    <div class="post-body" itemprop="articleBody"><p><img loading="lazy" src="https://i.mji.rip/2025/07/16/3c5661a8e29179a9b49020309941090c.png" width="500"/></p>
 <p>Study notes for Stanford CS224W: Machine Learning with Graphs by Jure
 Leskovec.</p>
 <span id="more"></span>
-<style>.lang-content {width: 100%;overflow: hidden;}.lang-content:not(:first-child) {display: none;}</style><div style="text-align: right; margin: 0 0 20px auto; max-width: 200px;"><button id="langToggle" onclick="toggleLanguage()" class="lang-switch-btn" style="width: 100%;padding: 10px 20px;border-radius: 8px;border: 2px solid #2c3e50;background-color: #fff;cursor: pointer;color: #2c3e50;font-size: 15px;transition: all 0.3s ease;display: flex;align-items: center;justify-content: center;gap: 8px;box-shadow: 0 2px 4px rgba(0,0,0,0.1);"><span class="button-text">切换中文</span></button></div>
-<div id="en-content" class="lang-content" style="display: block;"><h1 id="network-and-random-graph-properties">Network and Random Graph
+<button id="langToggle" type="button" aria-controls="en-content zh-content">切换中文</button><script defer src="/js/language-switch.js?v=8.29.1"></script>
+<div id="en-content" class="lang-content" lang="en"><h1 id="network-and-random-graph-properties">Network and Random Graph
 Properties</h1>
 <ul>
 <li>Degree Distribution: P(k)
@@ -409,23 +403,27 @@ k_{i}\left(k_{i}-1\right)}{k_{i}\left(k_{i}-1\right)}=p=\frac{\bar{k}}{n-1}
 \approx \frac{\bar{k}}{n}
 \]</span></p></li>
 <li><p>Connectivity: As p increases, the graph becomes increasingly
-likely to have connected subgraphs, specifically as follows: <img data-src="https://s1.ax1x.com/2020/03/30/GuQgQf.png"
+likely to have connected subgraphs, specifically as follows: <img loading="lazy"
+src="https://s1.ax1x.com/2020/03/30/GuQgQf.png"
 alt="GuQgQf.png" /></p></li>
 </ul></li>
 <li>Small World Model
 <ul>
 <li>Maintaining a high clustering coefficient while having a short
-diameter <a target="_blank" rel="noopener" href="https://imgchr.com/i/GulXgP"><img data-src="https://s1.ax1x.com/2020/03/30/GulXgP.png"
+diameter <a target="_blank" rel="noopener" href="https://imgchr.com/i/GulXgP"><img loading="lazy"
+src="https://s1.ax1x.com/2020/03/30/GulXgP.png"
 alt="GulXgP.png" /></a></li>
 <li>How to construct such a graph? Start with a high-clustering,
-long-diameter graph, and introduce shortcuts: <img data-src="https://s1.ax1x.com/2020/03/30/Gu3QeS.png" alt="Gu3QeS.png" /></li>
+long-diameter graph, and introduce shortcuts: <img loading="lazy"
+src="https://s1.ax1x.com/2020/03/30/Gu3QeS.png" alt="Gu3QeS.png" /></li>
 </ul></li>
 <li>Kronecker Graphs: Recursively generating large realistic graphs</li>
 </ul>
 <h1 id="graph-features-texture-subgraphs-small-graphs">Graph Features:
 Texture, Subgraphs, Small Graphs</h1>
 <ul>
-<li><p>Subgraphs, taking a three-node subgraph as an example: <img data-src="https://s1.ax1x.com/2020/03/30/Gu8hj0.png"
+<li><p>Subgraphs, taking a three-node subgraph as an example: <img loading="lazy"
+src="https://s1.ax1x.com/2020/03/30/Gu8hj0.png"
 alt="Gu8hj0.png" /></p></li>
 <li><p>Assuming all nodes are identical, subgraphs focus on structural
 features of nodes and edges. If we define a significance for each
@@ -462,7 +460,8 @@ different node types</li>
 </ul></li>
 <li><p>Generalizing the degree concept, Graphlet Degree Vector (GDV)
 represents the graphlets a node touches, with each type occupying a
-feature and its value being the number of such graphlets touched: <img data-src="https://s1.ax1x.com/2020/03/30/GutuVK.png"
+feature and its value being the number of such graphlets touched: <img loading="lazy"
+src="https://s1.ax1x.com/2020/03/30/GutuVK.png"
 alt="GutuVK.png" /></p></li>
 <li><p>GDV measures the local topological state of a node</p></li>
 <li><p>Finding graphlets/motifs: Three types of algorithms</p>
@@ -483,7 +482,8 @@ necessarily need to be directly connected or have indirect interactions,
 but occupy the same position in the neighborhood structure</li>
 <li>Structural equivalence: Nodes are structurally equivalent if they
 have the same relationships to all other nodes</li>
-<li>How to discover roles? ROIX algorithm <img data-src="https://s1.ax1x.com/2020/03/30/GuUd3Q.png" alt="GuUd3Q.png" /></li>
+<li>How to discover roles? ROIX algorithm <img loading="lazy"
+src="https://s1.ax1x.com/2020/03/30/GuUd3Q.png" alt="GuUd3Q.png" /></li>
 <li>Recursive feature extraction: Construct base features, continuously
 aggregate and iterate, prune using correlation</li>
 <li>Role extraction: Essentially matrix decomposition, viewing roles as
@@ -524,7 +524,7 @@ mathematical complexity</p></li>
 <li>Decomposition: Eigenvalue decomposition of L matrix</li>
 <li>Grouping: Sort nodes by component values, find a split value</li>
 <li>Visualization shows optimal splits correspond well to clustering
-<img data-src="https://s1.ax1x.com/2020/03/31/GKd2KH.png"
+<img loading="lazy" src="https://s1.ax1x.com/2020/03/31/GKd2KH.png"
 alt="GKd2KH.png" /></li>
 <li>Two multi-class clustering methods:
 <ol type="1">
@@ -600,7 +600,7 @@ Learning</h1>
 </ul></li>
 </ul>
 </div>
-<div id="zh-content" class="lang-content" style="display: none;"><h1 id="网络随机图的属性">网络、随机图的属性</h1>
+<div id="zh-content" class="lang-content" lang="zh"><h1 id="网络随机图的属性">网络、随机图的属性</h1>
 <ul>
 <li>degree distribution:P(k)
 <ul>
@@ -644,23 +644,25 @@ k_{i}\left(k_{i}-1\right)}{k_{i}\left(k_{i}-1\right)}=p=\frac{\bar{k}}{n-1}
 \approx \frac{\bar{k}}{n}
 \]</span></p></li>
 <li><p>connectivity:随着p的增大，图越来越可能出现连接子图，具体如下：
-<img data-src="https://s1.ax1x.com/2020/03/30/GuQgQf.png"
+<img loading="lazy" src="https://s1.ax1x.com/2020/03/30/GuQgQf.png"
 alt="GuQgQf.png" /></p></li>
 </ul></li>
 <li>small world model
 <ul>
 <li>在内聚程度很高的图上依然有很短的直径 <a
-target="_blank" rel="noopener" href="https://imgchr.com/i/GulXgP"><img data-src="https://s1.ax1x.com/2020/03/30/GulXgP.png"
+target="_blank" rel="noopener" href="https://imgchr.com/i/GulXgP"><img loading="lazy"
+src="https://s1.ax1x.com/2020/03/30/GulXgP.png"
 alt="GulXgP.png" /></a></li>
 <li>如何构造这样的图？首先以高内聚长直径的图作为起始图，在其中引入shortcut就可以了：
-<img data-src="https://s1.ax1x.com/2020/03/30/Gu3QeS.png"
+<img loading="lazy" src="https://s1.ax1x.com/2020/03/30/Gu3QeS.png"
 alt="Gu3QeS.png" /></li>
 </ul></li>
 <li>Kronecker graphs：递归的产生 large realistic graphs</li>
 </ul>
 <h1 id="图的特征纹理子图小图">图的特征：纹理、子图、小图</h1>
 <ul>
-<li><p>子图，以三个节点构成的子图为例： <img data-src="https://s1.ax1x.com/2020/03/30/Gu8hj0.png"
+<li><p>子图，以三个节点构成的子图为例： <img loading="lazy"
+src="https://s1.ax1x.com/2020/03/30/Gu8hj0.png"
 alt="Gu8hj0.png" /></p></li>
 <li><p>这里假设所有的节点都是相同的，子图只关注节点和边构成的结构特征。假如用一个significance来衡量每个子图，那么就可以构建一个feature
 vector。</p></li>
@@ -683,7 +685,7 @@ non-isomorphic
 subgraphs，在graphlet中，我们灌注node-level的特征，例如三个节点只有两种graphlet，即三角形或者一条直线连接三个点。在三角形中，每个节点是等价的（相对于graphlet中其他节点而言），而在一条直线中，两端的节点等价，中间的节点是另一类。graphlet非常稀疏，n=10的graphlet有11716571种，且不算其中不同类的节点。</p></li>
 <li><p>将度的概念泛化，Graphlet degree
 vector（GDV）指一个节点接触到的graphlet，每一类占一个feature，值为接触到的这一类graphlet的数量：
-<img data-src="https://s1.ax1x.com/2020/03/30/GutuVK.png"
+<img loading="lazy" src="https://s1.ax1x.com/2020/03/30/GutuVK.png"
 alt="GutuVK.png" /></p></li>
 <li><p>GDV衡量了节点的局部拓扑状态</p></li>
 <li><p>寻找graphlet/motifs：三类算法</p>
@@ -700,7 +702,8 @@ network。其和communities的区别：同一类role之间并不需要结构上�
 <li>那么可以定义节点级别的structurally equivalent: Nodes are
 structurally equivalent if they have the same relationships to all other
 nodes</li>
-<li>如何发现role?ROIX算法 <img data-src="https://s1.ax1x.com/2020/03/30/GuUd3Q.png" alt="GuUd3Q.png" /></li>
+<li>如何发现role?ROIX算法 <img loading="lazy"
+src="https://s1.ax1x.com/2020/03/30/GuUd3Q.png" alt="GuUd3Q.png" /></li>
 <li>recursive feature extraction：构建一些base
 feature，然后不断的aggregate不断的迭代，例如取mean，取sum，再通过相关性剪枝</li>
 <li>role extraction，实际上是一个矩阵的分解，将role看成latent
@@ -795,7 +798,7 @@ E}\left(y_{i}-y_{j}\right)^{2}
 <li>分解：对L矩阵做特征分解，得到每个节点在第二大特征值对应的特征向量上的分量</li>
 <li>分组：将节点按分量大小排序，找一个切分值，大于切分值的划为一组，小于切分值的划为一组。怎么找切分值？naive的方法就是设为0，expensive的方法就是都试一遍，取最好的</li>
 <li>通过可视化结果可以看到最优切分能够很好的对应聚类，而且多类也是一样，存在明显的分量差异：
-<img data-src="https://s1.ax1x.com/2020/03/31/GKd2KH.png"
+<img loading="lazy" src="https://s1.ax1x.com/2020/03/31/GKd2KH.png"
 alt="GKd2KH.png" /></li>
 <li>聚多类的两种方式：迭代式的聚类，每次聚两类；聚k类，找k个特征向量，而不仅仅是第二大的，然后相当于每个节点有k维特征，用k-means做聚类</li>
 <li>怎么确定聚几类？聚成k类时，第k大特征值和第k-1大特征值之间的差应该最大</li>
@@ -866,7 +869,8 @@ class="math inline">\(\phi\)</span></li>
 <li><span class="math inline">\(m_{i \rightarrow
 j}\left(Y_{j}\right)\)</span>代表i到j的belief，即邻居i对于节点j的label为<span
 class="math inline">\(Y_j\)</span>的估计</li>
-<li>则有： <a target="_blank" rel="noopener" href="https://imgchr.com/i/GKoNtK"><img data-src="https://s1.ax1x.com/2020/03/31/GKoNtK.png" alt="GKoNtK.png" /></a>
+<li>则有： <a target="_blank" rel="noopener" href="https://imgchr.com/i/GKoNtK"><img loading="lazy"
+src="https://s1.ax1x.com/2020/03/31/GKoNtK.png" alt="GKoNtK.png" /></a>
 即每次我们根据先验、label的转移概率、上一轮邻域节点的信念更新这一轮的信念；收敛之后根据先验和最终的邻域信念就可以推断中心节点的label</li>
 <li>参考论文：Netprobe: A Fast and Scalable System for Fraud Detection
 in Online Auction Networks Pandit et al., World Wide Web conference
@@ -895,7 +899,8 @@ vector，例如DeepWalk,node2vec,TransE</li>
 <li>优化目标是softmax之后的log-likelihood，和word
 embedding一样，这里需要对所有节点计算来配分母，计算量太大，解决方案也是与word2vec类似，采用negative
 sampling，只采样部分负样本，用Noise Contrastive
-Estimation的目标函数来近似softmax之后的结果 <img data-src="https://s1.ax1x.com/2020/03/31/GMWPvn.png" alt="GMWPvn.png" /></li>
+Estimation的目标函数来近似softmax之后的结果 <img loading="lazy"
+src="https://s1.ax1x.com/2020/03/31/GMWPvn.png" alt="GMWPvn.png" /></li>
 <li>假如我们对所有节点无差别的sample出一个定长的随机游走序列，那就是DeepWalk模型</li>
 </ul></li>
 <li>node2vec
@@ -905,7 +910,8 @@ Estimation的目标函数来近似softmax之后的结果 <img data-src="https://
 view；后者获取Local microscopic view</li>
 <li>node2vec在两者之间做了插值，定义参数q为Moving outwards (DFS) vs.
 inwards (BFS)的比例，同时还定义了返回参数p，即返回到初始点</li>
-<li>具体的游走策略如下： <img data-src="https://s1.ax1x.com/2020/03/31/GMfTOI.png" alt="GMfTOI.png" /></li>
+<li>具体的游走策略如下： <img loading="lazy"
+src="https://s1.ax1x.com/2020/03/31/GMfTOI.png" alt="GMfTOI.png" /></li>
 </ul></li>
 <li>TransE
 <ul>
@@ -950,7 +956,8 @@ lookup</li>
 <li>通过aggregate邻域节点来生成node
 embedding，aggregate的过程使用神经网络，每一个节点基于其邻接状态定义了一个计算图</li>
 <li>最简单的aggregate：收集邻域节点的embedding，做平均，然后当前节点embedding和邻域平均embedding做拼接输入一个神经网络，获得当前节点下一层的embedding:
-<a target="_blank" rel="noopener" href="https://imgchr.com/i/GQNyxe"><img data-src="https://s1.ax1x.com/2020/03/31/GQNyxe.png"
+<a target="_blank" rel="noopener" href="https://imgchr.com/i/GQNyxe"><img loading="lazy"
+src="https://s1.ax1x.com/2020/03/31/GQNyxe.png"
 alt="GQNyxe.png" /></a></li>
 <li>这样就完成了encoder的定义，可以直接进行supervised
 learning，也可以接上random walks里的各种无监督目标函数来训练node
@@ -965,7 +972,7 @@ embedding</li>
 <li>Kipf GCN
 <ul>
 <li>将每一层的aggregate&amp;update操作写成矩阵形式，就可以利用高效的稀疏矩阵操作来提速
-<img data-src="https://s1.ax1x.com/2020/03/31/GQaGnJ.png"
+<img loading="lazy" src="https://s1.ax1x.com/2020/03/31/GQaGnJ.png"
 alt="GQaGnJ.png" /></li>
 <li>其中的A都加了自环，邻域中包含了自己，而不是邻域与自己拼接，这里稍有不同。Kipf的形式其实是加权求和时权重做了对称归一化，考虑了邻域节点的度，而不仅仅考虑自身的度。</li>
 </ul></li>
@@ -1048,8 +1055,7 @@ initialization、 Network data whitening</li>
   <footer class="footer">
     <div class="footer-inner">
 
-  <div class="beian"><a href="https://beian.miit.gov.cn/" rel="noopener" target="_blank">ICP/IP地址/域名信息备案管理系统 </a>
-      <img src="http://www.beian.gov.cn/img/new/gongan.png" alt=""><a href="https://beian.mps.gov.cn/#/query/webSearch?code=%E4%BA%ACICP%E5%A4%872023015408%E5%8F%B7" rel="noopener" target="_blank">京ICP备2023015408号 </a>
+  <div class="beian"><a href="https://beian.miit.gov.cn/" rel="noopener" target="_blank">京ICP备2023015408号 </a>
   </div>
   <div class="copyright">
     &copy; 2017 – 
@@ -1070,7 +1076,7 @@ initialization、 Network data whitening</li>
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
-    <span title="Reading time total">17:40</span>
+    <span title="Reading time total">17:36</span>
   </span>
 </div>
 <div class="busuanzi-count">
@@ -1087,7 +1093,6 @@ initialization、 Network data whitening</li>
     <span class="toggle-line"></span>
     <span class="toggle-line"></span>
   </div>
-  <div class="sidebar-dimmer"></div>
   <div class="back-to-top" role="button" aria-label="Back to top">
     <i class="fa fa-arrow-up fa-lg"></i>
     <span>0%</span>

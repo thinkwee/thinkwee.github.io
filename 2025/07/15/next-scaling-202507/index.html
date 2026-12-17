@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="#222"><meta name="generator" content="Hexo 8.1.2">
+  <link rel="preload" href="/css/main.css?v=8.29.1" as="style">
 <link rel="preconnect" href="https://fonts.loli.net" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
@@ -11,14 +12,14 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
   <link rel="mask-icon" href="/images/logo.svg" color="#222">
 
-<link rel="stylesheet" href="/css/main.css?v=8.27.0">
+<link rel="stylesheet" href="/css/main.css?v=8.29.1">
 
 <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Noto+Serif+SC:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap&subset=latin,latin-ext">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"thinkwee.top","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.27.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500}},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"lazyload":true,"pangu":true,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":true,"duration":50,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js?v=8.27.0" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"thinkwee.top","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"pangu":true,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":true,"duration":50,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js?v=8.29.1" defer></script>
 
     <meta name="description" content="When the redundant designs we added in the pre-LLM era have been deleted by the bitter lesson, we are ready to scale up. In the era of RL for LLM, what should be the next scaling up?">
 <meta property="og:type" content="article">
@@ -67,7 +68,7 @@
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-96114782-1"></script>
   <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-96114782-1","only_pageview":false,"measure_protocol_api_secret":null}</script>
-  <script src="/js/third-party/analytics/google-analytics.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/analytics/google-analytics.js?v=8.29.1" defer></script>
 
 
 
@@ -77,25 +78,23 @@
 
 
   
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/lozad.js/1.16.0/lozad.min.js" integrity="sha256-mOFREFhqmHeQbXpK2lp4nA3qooVgACfh88fpJftLBbc=" crossorigin="anonymous" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/pangu/7.2.0/pangu.umd.js" integrity="sha256-JnmRRnJK7DC6RQJbAJb6AXOM9OmWzS6z8eYultk/48Y=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js?v=8.27.0" defer></script><script src="/js/motion.js?v=8.27.0" defer></script><script src="/js/sidebar.js?v=8.27.0" defer></script><script src="/js/next-boot.js?v=8.27.0" defer></script><script src="/js/bookmark.js?v=8.27.0" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pangu/7.2.1/pangu.umd.js" integrity="sha256-kRsxecBnwG6mULFPe2E6UKnNm8XfDOuDwCOprjLZuX8=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js?v=8.29.1" defer></script><script src="/js/motion.js?v=8.29.1" defer></script><script src="/js/sidebar.js?v=8.29.1" defer></script><script src="/js/next-boot.js?v=8.29.1" defer></script><script src="/js/bookmark.js?v=8.29.1" defer></script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
-<script src="/js/third-party/search/local-search.js?v=8.27.0" defer></script>
+<script src="/js/third-party/search/local-search.js?v=8.29.1" defer></script>
 
   <script class="next-config" data-name="pdf" type="application/json">{"object_url":{"url":"https://cdnjs.cloudflare.com/ajax/libs/pdfobject/2.3.1/pdfobject.min.js","integrity":"sha256-jI72I8ZLVflVOisZIOaLvRew3tyvzeu6aZXFm7P7dEo="},"url":"/lib/pdf/web/viewer.html"}</script>
-  <script src="/js/third-party/tags/pdf.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/tags/pdf.js?v=8.29.1" defer></script>
 
   <script class="next-config" data-name="mermaid" type="application/json">{"enable":true,"theme":{"light":"default","dark":"dark"},"js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.10.1/mermaid.min.js","integrity":"sha256-BmQmdWDS8X2OTbrwELWK366LV6escyWhHHe0XCTU/Hk="}}</script>
-  <script src="/js/third-party/tags/mermaid.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/tags/mermaid.js?v=8.29.1" defer></script>
 
 
 
 
-  <script src="/js/third-party/addtoany.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/addtoany.js?v=8.29.1" defer></script>
 
   
   <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
@@ -105,18 +104,18 @@
 
   
 
-  <script class="next-config" data-name="enableMath" type="application/json">true</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js","integrity":"sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI="}}</script>
-<script src="/js/third-party/math/mathjax.js?v=8.27.0" defer></script>
+  <script class="next-config" data-name="enableMath" type="application/json">true</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","display_overflow":"scroll","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/4.1.3/tex-mml-chtml.js","integrity":"sha256-ihPtDDm7pTmSF9ViEsItlvsrBTsNkz0MOXMchzOwCQw="}}</script>
+<script src="/js/third-party/math/mathjax.js?v=8.29.1" defer></script>
 
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/3.0.1/quicklink.umd.js" integrity="sha256-44BednzIpUeQJcY8qtLyarFu0UCCTbgmWOvaoehiFQQ=" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/3.0.2/quicklink.umd.js" integrity="sha256-Qo2BTvlsBVXIr5fEHp8xlBpUmkbDINr5cQZeSfMTES8=" crossorigin="anonymous" defer></script>
   <script class="next-config" data-name="quicklink" type="application/json">{"enable":true,"home":false,"archive":false,"delay":true,"timeout":3000,"priority":true,"url":"https://thinkwee.top/2025/07/15/next-scaling-202507/"}</script>
-  <script src="/js/third-party/quicklink.js?v=8.27.0" defer></script>
+  <script src="/js/third-party/quicklink.js?v=8.29.1" defer></script>
 
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
-<!-- hexo injector head_end start --><script>(function() {function calculateHeight(element) {let height = 0;const items = element.children;for (let i = 0; i < items.length; i++) {height += items[i].offsetHeight || 25;const child = items[i].querySelector(".nav-child");if (child && child.style.display !== "none") {height += calculateHeight(child);}}return height;}function generateToc(lang, container) {const content = document.getElementById(lang + "-content");if (!content) return;const headers = Array.from(content.querySelectorAll("h1, h2, h3, h4, h5, h6"));if (headers.length === 0) return;const ol = document.createElement("ol");ol.className = "nav";let currentLevel = 1;let currentOl = ol;let stack = [ol];let counters = [0, 0, 0, 0, 0, 0];headers.forEach((header, index) => {const level = parseInt(header.tagName[1]);counters[level - 1]++;for (let i = level; i < 6; i++) counters[i] = 0;const li = document.createElement("li");li.className = "nav-item nav-level-" + level;if (level === 1 && index === 0) {li.classList.add("active", "active-current");}const link = document.createElement("a");link.className = "nav-link";if (level === 1 && index === 0) link.classList.add("active");link.href = "#" + header.id;const numSpan = document.createElement("span");numSpan.className = "nav-number";numSpan.textContent = counters.slice(0, level).filter(n => n > 0).join(".");const textSpan = document.createElement("span");textSpan.className = "nav-text";textSpan.textContent = header.textContent;link.appendChild(numSpan);link.appendChild(document.createTextNode(" "));link.appendChild(textSpan);li.appendChild(link);if (level > currentLevel) {const newOl = document.createElement("ol");newOl.className = "nav-child";if (currentLevel === 1) {newOl.style.display = "block";stack[currentLevel - 1].lastElementChild.classList.add("active");}stack[currentLevel - 1].lastElementChild.appendChild(newOl);stack[level - 1] = newOl;currentOl = newOl;} else if (level < currentLevel) {currentOl = stack[level - 1];}currentOl.appendChild(li);currentLevel = level;});container.appendChild(ol);setTimeout(() => {const navHeight = calculateHeight(ol);ol.style.setProperty("--height", navHeight + "px");const navChilds = ol.getElementsByClassName("nav-child");Array.from(navChilds).forEach(child => {if (child.style.display === "block") {const childHeight = calculateHeight(child);child.style.setProperty("--height", childHeight + "px");}});}, 0);return ol;}function updateActiveHeading() {const activeLang = document.getElementById("en-content").style.display === "block" ? "en" : "zh";const content = document.getElementById(activeLang + "-content");const toc = document.getElementById(activeLang + "-toc");if (!content || !toc) return;const headers = Array.from(content.querySelectorAll("h1, h2, h3, h4, h5, h6"));const scrollPos = window.scrollY + window.innerHeight / 3;let activeHeader = null;for (let i = headers.length - 1; i >= 0; i--) {const header = headers[i];const headerTop = header.getBoundingClientRect().top + window.scrollY;if (headerTop <= scrollPos) {activeHeader = header;break;}}const links = toc.getElementsByClassName("nav-link");Array.from(links).forEach(link => {link.classList.remove("active");const parentLi = link.parentElement;if (parentLi) {parentLi.classList.remove("active", "active-current");}});if (activeHeader) {const activeLink = toc.querySelector(`a[href="#${activeHeader.id}"]`);if (activeLink) {activeLink.classList.add("active");let parent = activeLink.parentElement;while (parent && parent.classList) {if (parent.classList.contains("nav-item")) {parent.classList.add("active");if (parent.classList.contains("nav-level-1")) {parent.classList.add("active-current");}}parent = parent.parentElement;}}}}function initTippy() {document.querySelectorAll(".refplus-num").forEach((ref) => {if (ref._tippy) {ref._tippy.destroy();}let refid = ref.firstChild.href.replace(location.origin+location.pathname,"");let refel = document.querySelector(refid);if (!refel) return;let refnum = refel.dataset.num;let ref_content = refel.innerText.replace(`[${refnum}]`,"");tippy(ref, {content: ref_content,});});}function initToc() {const originalToc = document.querySelector(".post-toc-wrap");if (!originalToc || !document.getElementById("langToggle")) return;const tocContainer = document.createElement("div");tocContainer.className = "post-toc-wrap sidebar-panel sidebar-panel-active";const enToc = document.createElement("div");enToc.id = "en-toc";enToc.className = "post-toc motion-element";enToc.style.display = "block";const zhToc = document.createElement("div");zhToc.id = "zh-toc";zhToc.className = "post-toc motion-element";zhToc.style.display = "none";generateToc("en", enToc);generateToc("zh", zhToc);tocContainer.appendChild(enToc);tocContainer.appendChild(zhToc);originalToc.parentNode.replaceChild(tocContainer, originalToc);window.addEventListener("scroll", updateActiveHeading);setTimeout(updateActiveHeading, 0);}window.toggleLanguage = function() {const enContent = document.getElementById("en-content");const zhContent = document.getElementById("zh-content");const enToc = document.getElementById("en-toc");const zhToc = document.getElementById("zh-toc");const button = document.getElementById("langToggle");if (!enContent || !zhContent || !enToc || !zhToc || !button) return;const isEnglish = enContent.style.display === "block";enContent.style.display = isEnglish ? "none" : "block";zhContent.style.display = isEnglish ? "block" : "none";enToc.style.display = isEnglish ? "none" : "block";zhToc.style.display = isEnglish ? "block" : "none";button.querySelector(".button-text").textContent = isEnglish ? "Switch to English" : "切换中文";setTimeout(updateActiveHeading, 0);setTimeout(initTippy, 100);};document.addEventListener("DOMContentLoaded", function() {initToc();setTimeout(initTippy, 3000);});})();</script><style>.post-toc { transition: all 0.2s ease-in-out; }.post-toc .nav { padding-left: 0; }.post-toc .nav-child { padding-left: 1em; }.post-toc .nav-item { line-height: 1.8; }.post-toc .nav-link { color: #555; }.post-toc .nav-link:hover { color: #222; }.post-toc .nav-link.active { color: #fc6423; }.post-toc .active > .nav-link { color: #fc6423; }.post-toc .active-current > .nav-link { color: #fc6423; }</style><!-- hexo injector head_end end --></head>
+</head>
 
 <body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
   <div class="headband"></div>
@@ -124,12 +123,8 @@
   <main class="main">
     <div class="column">
       <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="Toggle navigation bar" role="button">
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-    </div>
+  <div class="site-nav-search popup-trigger" aria-label="Search" role="button">
+      <i class="fa fa-search fa-fw fa-lg"></i>
   </div>
 
   <div class="site-meta">
@@ -142,10 +137,8 @@
       <p class="site-subtitle" itemprop="description">Too Stupid to Give Up Thinking</p>
   </div>
 
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger" aria-label="Search" role="button">
-        <i class="fa fa-search fa-fw fa-lg"></i>
-    </div>
+  <div class="site-nav-toggle" aria-label="Toggle navigation bar" role="button">
+      <i class="fa fa-ellipsis fa-fw fa-lg"></i>
   </div>
 </div>
 
@@ -162,7 +155,8 @@
 
 
 
-  <div class="search-pop-overlay">
+  
+  <template id="search-popup-template"><div class="search-pop-overlay">
     <div class="popup search-popup">
       <div class="search-header">
         <span class="search-icon">
@@ -183,7 +177,7 @@
         </div>
       </div>
     </div>
-  </div>
+  </div></template>
 
 </header>
         
@@ -331,7 +325,7 @@ Learning</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" hre
     <span class="post-meta-break"></span>
     <span class="post-meta-item" title="Word count in article">
       <span class="post-meta-item-icon">
-        <i class="far fa-file-word"></i>
+        <i class="far fa-file-lines"></i>
       </span>
       <span class="post-meta-item-text">Word count in article: </span>
       <span>14k</span>
@@ -351,13 +345,13 @@ Learning</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" hre
     
     
     
-    <div class="post-body" itemprop="articleBody"><p><a target="_blank" rel="noopener" href="https://imgse.com/i/pV1R7X8"><img data-src="https://s21.ax1x.com/2025/07/16/pV1R7X8.md.webp" alt="pV1R7X8.md.webp"></a></p>
+    <div class="post-body" itemprop="articleBody"><p><a target="_blank" rel="noopener" href="https://imgse.com/i/pV1R7X8"><img loading="lazy" src="https://s21.ax1x.com/2025/07/16/pV1R7X8.md.webp" alt="pV1R7X8.md.webp"></a></p>
 <p>When the redundant designs we added in the pre-LLM era have been
 deleted by the bitter lesson, we are ready to scale up. In the era of RL
 for LLM, what should be the next scaling up?</p>
 <span id="more"></span>
-<style>.lang-content {width: 100%;overflow: hidden;}.lang-content:not(:first-child) {display: none;}</style><div style="text-align: right; margin: 0 0 20px auto; max-width: 200px;"><button id="langToggle" onclick="toggleLanguage()" class="lang-switch-btn" style="width: 100%;padding: 10px 20px;border-radius: 8px;border: 2px solid #2c3e50;background-color: #fff;cursor: pointer;color: #2c3e50;font-size: 15px;transition: all 0.3s ease;display: flex;align-items: center;justify-content: center;gap: 8px;box-shadow: 0 2px 4px rgba(0,0,0,0.1);"><span class="button-text">切换中文</span></button></div>
-<div id="en-content" class="lang-content" style="display: block;"><h1 id="towards-general-reasoning">Towards General Reasoning</h1>
+<button id="langToggle" type="button" aria-controls="en-content zh-content">切换中文</button><script defer src="/js/language-switch.js?v=8.29.1"></script>
+<div id="en-content" class="lang-content" lang="en"><h1 id="towards-general-reasoning">Towards General Reasoning</h1>
 <ul>
 <li>I've been following recent developments on Agents and the line of
 work on Incentive Training for Reasoning sparked by DeepSeek. A few days
@@ -387,7 +381,7 @@ to scale up the knowledge and capabilities learned from next token
 prediction, in various ways and from different angles.</li>
 </ul>
 <h1 id="next-token-prediction">Next Token Prediction</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/5c71b7331c275cbc784bd315744eb000.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/5c71b7331c275cbc784bd315744eb000.webp" width="800"></p>
 <ul>
 <li>At the top, <em>Next token prediction is all you need</em>. A
 general consensus seems to be that knowledge is primarily acquired
@@ -413,7 +407,7 @@ it is really scaling up post-training.</li>
 </ul>
 <h1 id="scaling-up-human-feedback-with-reward-models">Scaling Up Human
 Feedback with Reward Models</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/4bdc98917e64f45c74bb2272c5225fae.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/4bdc98917e64f45c74bb2272c5225fae.webp" width="800"></p>
 <ul>
 <li>Moving to the lower left is the RLHF path proposed by OpenAI.
 Besides highlighting the importance of human feedback (beyond objective
@@ -431,7 +425,7 @@ this cold start is done, OpenAI productized it (ChatGPT), enabling
 continuous data collection and spinning up a data flywheel.</li>
 </ul>
 <h1 id="verifiable-rewards">Verifiable Rewards</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/983b3a2577db47a72f6f30615fff2430.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/983b3a2577db47a72f6f30615fff2430.webp" width="800"></p>
 <ul>
 <li>Moving rightward, we see RLVR—DeepSeek’s exploration of end-to-end
 RL with outcome rewards, undertaken in the broader effort to replicate
@@ -453,7 +447,7 @@ potential lies in higher efficiency scaling.</li>
 </ul>
 <h1 id="llms-implicitly-contain-reward-models">LLMs Implicitly Contain
 Reward Models</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/51c2cec1e457b7dbdfea261bacda5363.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/51c2cec1e457b7dbdfea261bacda5363.webp" width="800"></p>
 <ul>
 <li>Below RLHF, we see the realization that LLM-based policy models
 inherently contain reward models:
@@ -480,7 +474,7 @@ even during pretraining.</li>
 </ul>
 <h1 id="llms-implicitly-contain-verifier-models">LLMs Implicitly Contain
 Verifier Models</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/41910a45eba55627de00243f82207fdc.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/41910a45eba55627de00243f82207fdc.webp" width="800"></p>
 <ul>
 <li>Further right, mirroring the idea of Secret Reward Model under RLHF,
 is the RLVR counterpart: in RLVR, the LLM itself serves as a verifier
@@ -497,7 +491,7 @@ as both policy and reward.</li>
 </ul>
 <h1 id="scaling-up-reinforcement-learning">Scaling Up Reinforcement
 Learning</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/3f4d3619d0bf4112fbc0386139871937.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/3f4d3619d0bf4112fbc0386139871937.webp" width="800"></p>
 <ul>
 <li>At the bottom, we see the community’s recent efforts in scaling RL
 for LLMs:
@@ -511,7 +505,7 @@ done so with pretraining-level scale.</li>
 </ul></li>
 </ul>
 <h1 id="converging-to-a-single-point">Converging to a Single Point</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/298e8cda183da68a8d7f44739a1cde8e.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/298e8cda183da68a8d7f44739a1cde8e.webp" width="800"></p>
 <ul>
 <li>Looking back at the road we've traveled, we see everything converges
 to one point:
@@ -531,7 +525,7 @@ slide suggests—less structure, more performance. We began by adding
 various models and structures, and now we’re removing them one by
 one:</li>
 </ul>
-<p><img data-src="https://i.mji.rip/2025/07/16/23a1a1ebeb4308046cb91071b0afa865.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/23a1a1ebeb4308046cb91071b0afa865.webp" width="800"></p>
 <blockquote>
 <p>
 As a community we love adding structures but a lot less for removing
@@ -543,7 +537,7 @@ Chung's tweet on Less Structure</a>]</strong>
 </footer>
 </blockquote>
 <h1 id="the-next-step">The Next Step</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/ecb64f8e8fd05a37beaa567f2e1c4fff.webp" width="400"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/ecb64f8e8fd05a37beaa567f2e1c4fff.webp" width="400"></p>
 <ul>
 <li>So what should we scale next? And how?</li>
 <li>One seemingly obvious answer is: from training to inference, to
@@ -610,7 +604,7 @@ possible.</li>
 <p>If you found the topics in this blog post interesting and would like
 to cite it, you may use the following BibTeX entry: </p><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">@article{next_scaling_202507,</span><br><span class="line">  author = {Wei Liu},</span><br><span class="line">  title = {What is the Next Step for Scaling in the Era of RL for LLM?},</span><br><span class="line">  year = {2025},</span><br><span class="line">  month = {7},</span><br><span class="line">  url = {https://thinkwee.top/2025/07/15/next-scaling-202507/#more},</span><br><span class="line">  note = {Blog post}</span><br><span class="line">}</span><br></pre></td></tr></table></figure><p></p>
 </div>
-<div id="zh-content" class="lang-content" style="display: none;"><h1 id="迈向通用推理">迈向通用推理</h1>
+<div id="zh-content" class="lang-content" lang="zh"><h1 id="迈向通用推理">迈向通用推理</h1>
 <ul>
 <li>最近一直在关注Agent以及由DeepSeek引发的一系列Incentive Training for
 Reasoning工作。直到前几天Kimi K2的发布，瞅了一眼其general
@@ -636,7 +630,7 @@ your future.”</li>
 up从next token prediction里学习到的知识与能力。</li>
 </ul>
 <h1 id="下一个token预测">下一个token预测</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/5c71b7331c275cbc784bd315744eb000.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/5c71b7331c275cbc784bd315744eb000.webp" width="800"></p>
 <ul>
 <li>最上方，Next token prediction is all you
 need。应该是大家的一点共识是，知识主要从预训练获取。后训练更多的是对能力的steering/incentivize。将知识训进模型优先的选择还是continue
@@ -656,7 +650,7 @@ scaling，但其实inference time
 scaling依赖后训练对能力的激发，这实际上是在scale up后训练。</li>
 </ul>
 <h1 id="用奖励模型scale-up人类反馈">用奖励模型scale up人类反馈</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/4bdc98917e64f45c74bb2272c5225fae.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/4bdc98917e64f45c74bb2272c5225fae.webp" width="800"></p>
 <ul>
 <li>往左下，即OpenAI提出的RLHF路线。这条路线除了证明human
 feedback的重要性（在客观正确之上，还有hard-to-verify好坏的差别）之外，我个人认为还有一点很重要，即用reward
@@ -669,7 +663,7 @@ model足以指导强大的policy，因为提出问题总比解决问题简单（
 Gap）。当这个冷启动完成之后，OpenAI将其产品化（ChatGPT），从而可以不断地收集新的用户数据，完成数据飞轮。</li>
 </ul>
 <h1 id="可验证奖励">可验证奖励</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/983b3a2577db47a72f6f30615fff2430.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/983b3a2577db47a72f6f30615fff2430.webp" width="800"></p>
 <ul>
 <li>往右，是RLVR，即DeepSeek在全员复现OpenAI
 o1的背景下，探索出的一条路径：借助端到端的RL with outcome
@@ -685,7 +679,7 @@ up。</li>
 </ul></li>
 </ul>
 <h1 id="llm隐含了奖励模型">LLM隐含了奖励模型</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/51c2cec1e457b7dbdfea261bacda5363.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/51c2cec1e457b7dbdfea261bacda5363.webp" width="800"></p>
 <ul>
 <li>RLHF往下，是人们发现基于LLM的policy model本身就隐含了奖励模型。
 <ul>
@@ -706,7 +700,7 @@ function。这延续了DPO的想法，不仅仅在后训练，在预训练上LLM
 </ul></li>
 </ul>
 <h1 id="llm隐含了验证模型">LLM隐含了验证模型</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/41910a45eba55627de00243f82207fdc.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/41910a45eba55627de00243f82207fdc.webp" width="800"></p>
 <ul>
 <li>再往右，是RLVR下方的和Secret Reward
 Model互为镜像的观点：对于RLHF，LLM本身就是一个reward
@@ -721,7 +715,7 @@ training，LLM本身就足以成为一个足够好的反馈信号提取器。在
 &amp; reward。</li>
 </ul>
 <h1 id="scale-up强化学习">Scale up强化学习</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/3f4d3619d0bf4112fbc0386139871937.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/3f4d3619d0bf4112fbc0386139871937.webp" width="800"></p>
 <ul>
 <li>最后下方，是大家最近在RL for LLM里发力的一件事，也就是如何scaling
 RL:
@@ -734,7 +728,7 @@ up</li>
 </ul></li>
 </ul>
 <h1 id="汇聚一点">汇聚一点</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/298e8cda183da68a8d7f44739a1cde8e.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/298e8cda183da68a8d7f44739a1cde8e.webp" width="800"></p>
 <ul>
 <li>这时我们回过头看走来的路，就会发现一切回归到了一个点：
 <ul>
@@ -748,7 +742,7 @@ K2关于general reasoning部分的insight。正如Hyung Won
 Chung那张ppt所言，less structure, more
 performance，我们最开始添加了各种模型，各种架构，然后我们再一一删掉：</li>
 </ul>
-<p><img data-src="https://i.mji.rip/2025/07/16/23a1a1ebeb4308046cb91071b0afa865.webp" width="800"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/23a1a1ebeb4308046cb91071b0afa865.webp" width="800"></p>
 <blockquote>
 <p>
 As a community we love adding structures but a lot less for removing
@@ -760,7 +754,7 @@ Chung's tweet on Less Structure</a>]</strong>
 </footer>
 </blockquote>
 <h1 id="下一步">下一步</h1>
-<p><img data-src="https://i.mji.rip/2025/07/16/ecb64f8e8fd05a37beaa567f2e1c4fff.webp" width="400"></p>
+<p><img loading="lazy" src="https://i.mji.rip/2025/07/16/ecb64f8e8fd05a37beaa567f2e1c4fff.webp" width="400"></p>
 <ul>
 <li>那下一步，我们该scale什么？以何种方式scale up？</li>
 <li>一个看似显然的观点是，从training到inference，再到agentic，再到multiagent，下一步我们应该scaling
@@ -815,7 +809,7 @@ on Stop Working on RL</a>]</strong>
         padding:0;
         margin:0;
         list-style:none;
-    }；
+    };
     </style>
     <script src="https://unpkg.com/@popperjs/core@2"></script>
     <script src="https://unpkg.com/tippy.js@6"></script>
@@ -879,8 +873,7 @@ on Stop Working on RL</a>]</strong>
   <footer class="footer">
     <div class="footer-inner">
 
-  <div class="beian"><a href="https://beian.miit.gov.cn/" rel="noopener" target="_blank">ICP/IP地址/域名信息备案管理系统 </a>
-      <img src="http://www.beian.gov.cn/img/new/gongan.png" alt=""><a href="https://beian.mps.gov.cn/#/query/webSearch?code=%E4%BA%ACICP%E5%A4%872023015408%E5%8F%B7" rel="noopener" target="_blank">京ICP备2023015408号 </a>
+  <div class="beian"><a href="https://beian.miit.gov.cn/" rel="noopener" target="_blank">京ICP备2023015408号 </a>
   </div>
   <div class="copyright">
     &copy; 2017 – 
@@ -901,7 +894,7 @@ on Stop Working on RL</a>]</strong>
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
-    <span title="Reading time total">17:40</span>
+    <span title="Reading time total">17:36</span>
   </span>
 </div>
 <div class="busuanzi-count">
@@ -918,7 +911,6 @@ on Stop Working on RL</a>]</strong>
     <span class="toggle-line"></span>
     <span class="toggle-line"></span>
   </div>
-  <div class="sidebar-dimmer"></div>
   <div class="back-to-top" role="button" aria-label="Back to top">
     <i class="fa fa-arrow-up fa-lg"></i>
     <span>0%</span>
