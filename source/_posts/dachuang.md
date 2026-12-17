@@ -479,10 +479,10 @@ Communication with an Electronic Keyboard
         
     
 
-    # 乐谱分享
-    -    显示乐谱的是Github上一个魔改的ImageView:[PinchImageView](https://github.com/boycy815/PinchImageView)
-    -    定义其长按事件，触发一个分享的intent
-    ```Java
+# Sharing sheet music
+- The score is displayed using [PinchImageView](https://github.com/boycy815/PinchImageView), a modified Android ImageView.
+- A long press launches a sharing intent.
+```Java
         showpic.setOnLongClickListener(new View.OnLongClickListener() {
                     @Override
                     public boolean onLongClick(View v) {
@@ -516,7 +516,7 @@ Communication with an Electronic Keyboard
                         return true;
                     }
                 });
-    
+```
 
 
 
@@ -899,7 +899,6 @@ private class MsgThread extends Thread {
                      isconnected = false;
                      Log.i("piano", "socket closed");
                  }
-  ```
 
                 }
             });

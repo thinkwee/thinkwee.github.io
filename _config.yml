@@ -17,7 +17,7 @@ url: https://thinkwee.top
 root: /
 permalink: :year/:month/:day/:title/
 # permalink: :title.html
-permalink_defaults: :title.html
+permalink_defaults: {}
 pretty_urls:
   trailing_index: true # Set to false to remove trailing 'index.html' from permalinks
   trailing_html: true # Set to false to remove trailing '.html' from permalinks
@@ -30,10 +30,11 @@ archive_dir: archives
 category_dir: categories
 code_dir: downloads/code
 i18n_dir: :lang
-skip_render: 
+skip_render:
+  - google785ae9e190b58461.html
   - baidu_verify_code-tcgBaZGbAl.html
-  - novel/*
-  - game/*
+  - novel/**
+  - game/**
 
 # Writing
 new_post_name: :title.md # File name of new posts
@@ -47,6 +48,7 @@ filename_case: 0
 render_drafts: false
 post_asset_folder: false
 future: true
+syntax_highlighter: highlight.js
 highlight:
   enable: true
   line_number: true
@@ -109,17 +111,11 @@ refplus:
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
-deploy: 
+deploy:
 - type: git
   repo: git@github.com:thinkwee/thinkwee.github.io.git
   branch: master
 - type: baidu_url_submitter
-
-backup:
-    type: git
-    theme: next
-    repository:
-        github: git@github.com:thinkwee/thinkwee.github.io.git,hexo
 
 baidusitemap:
   path: baidusitemap.xml
@@ -133,14 +129,9 @@ search:
 
 baidu_url_submit:
   count: 50
-  host: https://thinkwee.top
-  token: XGftmz9gMcWoi1vK
   path: baidu_urls.txt
+  host: https://thinkwee.top
 
-# leancloud_counter_security:
-#   enable_sync: true
-#   app_id: g58NgfMJBlwTyftr6hizdozq-gzGzoHsz
-#   app_key: 1nA1tNVxeeSlAumHogP0PvSd
-#   server_url: https://leancloud.cn
-#   username: thinkwee # Will be asked while deploying if is left blank
-#   password: <your password> # Recommmended to be left blank. Will be asked while deploying if is left blank
+pandoc:
+  args: [--from=markdown-smart, --to=html-smart, --mathjax]
+  timeout: 30000

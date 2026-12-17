@@ -63,7 +63,7 @@ Please checkout our [project page](https://huggingface.co/spaces/thinkwee/DDR_Be
 # Read More
 
 - Please checkout
- -  [Notion Blog](https://thinkwee.top/2026/02/05/ddrbench/)
+ -  [Notion Blog](https://thinkwee.notion.site/ddrbench)
  -  [arXiv Paper](https://arxiv.org/abs/2602.02039)
  -  [Project Page](https://huggingface.co/spaces/thinkwee/DDR_Bench)
  -  [Github](https://github.com/thinkwee/DDR_Bench)
@@ -127,7 +127,7 @@ If you found the topics in this blog post interesting and would like to cite it,
 # 了解更多
 
 - 请查看我们的
- -  [Notion Blog](https://thinkwee.top/2026/02/05/ddrbench/)
+ -  [Notion Blog](https://thinkwee.notion.site/ddrbench)
  -  [arXiv Paper](https://arxiv.org/abs/2602.02039)
  -  [Project Page](https://huggingface.co/spaces/thinkwee/DDR_Bench)
  -  [Github](https://github.com/thinkwee/DDR_Bench)

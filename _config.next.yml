@@ -1,0 +1,147 @@
+minify: true
+scheme: Gemini
+darkmode: false
+menu:
+  home: / || fa fa-home
+  about: /about/ || fa fa-user
+  archives: /archives/ || fa fa-archive
+  iAgents: /iagents/ || fa fa-robot
+  DDRBench: https://thinkwee.notion.site/ddrbench || fa-solid fa-user-secret
+  NOVER: https://huggingface.co/spaces/thinkwee/NOVER || fa fa-wind
+  HiMe: https://github.com/thinkwee/hime || fa fa-heartbeat
+menu_settings:
+  icons: true
+  badges: true
+avatar:
+  url: null
+  rounded: true
+  rotated: true
+social:
+  GitHub: https://github.com/thinkwee || fab fa-github
+  E-Mail: mailto:thinkwee2767@gmail.com || fa fa-envelope
+  Twitter: https://twitter.com/thinkwee2767 || fab fa-twitter
+  GScholar: https://scholar.google.com/citations?hl=en&user=QvW2leIAAAAJ || fa fa-graduation-cap
+social_icons:
+  enable: true
+  icons_only: false
+  transition: true
+footer:
+  since: 2017
+  icon:
+    name: fa fa-heart
+    animated: true
+    color: '#ff0000'
+  copyright: null
+  powered: true
+  beian:
+    enable: true
+    icp: 京ICP备2023015408号
+preconnect: true
+mobile_layout_economy: true
+codeblock:
+  theme:
+    light: default
+    dark: stackoverflow-dark
+  prism:
+    light: prism
+    dark: prism-dark
+  copy_button:
+    enable: true
+    style: mac
+  fold:
+    enable: false
+    height: 500
+reading_progress:
+  enable: true
+  start_at: left
+  position: top
+  reversed: false
+  color: '#37c6c0'
+  height: 3px
+bookmark:
+  enable: true
+  color: '#222'
+  save: auto
+github_banner:
+  enable: true
+  permalink: https://github.com/thinkwee
+font:
+  enable: true
+  host: https://fonts.loli.net
+  global:
+    external: true
+    family: Noto Serif SC
+    size: 0.8
+  title:
+    external: true
+    family: Noto Serif SC
+    size: null
+  headings:
+    external: true
+    family: Noto Serif SC
+    size: null
+  posts:
+    external: true
+    family: Noto Serif SC
+  codes:
+    external: true
+    family: Noto Serif SC
+pdf:
+  enable: true
+  height: 500px
+mermaid:
+  enable: true
+  theme:
+    light: default
+    dark: dark
+refplus:
+  tippy: true
+math:
+  every_page: true
+  mathjax:
+    enable: true
+    tags: none
+mediumzoom: true
+pangu: true
+quicklink:
+  enable: true
+  home: false
+  archive: false
+  delay: true
+  timeout: 3000
+  priority: true
+motion:
+  enable: true
+  async: true
+  duration: 50
+  transition:
+    menu_item: fadeInDown
+    post_block: fadeIn
+    post_header: fadeInDown
+    post_body: fadeInDown
+    coll_header: fadeInLeft
+    sidebar: fadeInUp
+addtoany:
+  enable: true
+  buttons:
+    - facebook
+    - twitter
+google_analytics:
+  tracking_id: UA-96114782-1
+  only_pageview: false
+  measure_protocol_api_secret: null
+busuanzi_count:
+  enable: true
+  total_visitors: false
+  total_visitors_icon: fa fa-user
+  total_views: false
+  total_views_icon: fa fa-eye
+  post_views: true
+  post_views_icon: far fa-eye
+local_search:
+  enable: true
+  top_n_per_article: 1
+  unescape: false
+  preload: false
+custom_file_path:
+  style: source/_data/styles.styl
