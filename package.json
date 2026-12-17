@@ -7,23 +7,22 @@
     "clean": "hexo clean",
     "deploy": "hexo deploy",
     "server": "hexo server",
-    "test": "npm run clean && npm run build && node test/site.cjs"
+    "test": "npm run clean && npm run build && node test/site.cjs && node test/deploy.cjs",
+    "release": "npm test && hexo deploy && hexo backup && git push"
   },
   "hexo": {
     "version": "8.1.2"
   },
   "dependencies": {
     "hexo": "^8.1.2",
-    "hexo-deployer-git": "^4.0.0",
     "hexo-generator-archive": "^2.0.0",
-    "hexo-generator-baidu-sitemap": "^0.1.0",
     "hexo-generator-category": "^2.0.0",
+    "hexo-generator-feed": "^4.0.0",
     "hexo-generator-index": "^4.0.0",
     "hexo-generator-searchdb": "^1.5.0",
     "hexo-generator-sitemap": "^3.0.1",
     "hexo-generator-tag": "^2.0.0",
     "hexo-reference-plus": "^1.1.1",
-    "hexo-renderer-ejs": "^2.0.0",
     "hexo-renderer-pandoc": "^0.5.0",
     "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
@@ -32,14 +31,9 @@
     "hexo-translation-switch": "file:plugins/hexo-translation-switch"
   },
   "overrides": {
-    "hexo-generator-baidu-sitemap": {
-      "hexo": "$hexo",
-      "ejs": "^3.1.10"
-    },
     "hexo-symbols-count-time": {
       "highlight.js": "^11.11.1"
     },
-    "minimist": "^1.2.8",
     "hexo-renderer-stylus": {
       "stylus": "^0.64.0"
     },

@@ -55,3 +55,37 @@ const expected = globSync('source/_posts/**/*.md').filter(path => read(path).inc
 assert.ok(count > 0);
 assert.equal(count, expected.length);
 console.log(`Verified ${count} bilingual posts, static files, indexes and theme assets.`);
+
+const home = output('index.html');
+assert.match(home, /href="\/rss.xml"/);
+assert.match(home, /href="\/icons\/icons.css\?v=/);
+assert.match(home, /<img fetchpriority="high"/);
+assert.match(home, /<img loading="lazy"/);
+assert.match(home, /srcset="\/img\/covers\//);
+assert.doesNotMatch(home, /googletagmanager.com|fonts.loli.net|quicklink\.umd|mathjax\.js/);
+assert.match(output('404.html'), /name="robots" content="noindex"/);
+const rss = new JSDOM(output('rss.xml'), { contentType: 'text/xml' });
+assert.ok(rss.window.document.querySelector('channel > item > link'));
+rss.window.close();
+
+// Exact casing matters on the Linux server, including when tests run on macOS.
+const files = new Set(globSync('**/*', { cwd: 'public' }));
+const urls = new JSDOM(output('sitemap.xml'), { contentType: 'text/xml' });
+for (const loc of urls.window.document.querySelectorAll('loc')) {
+  const path = decodeURIComponent(new URL(loc.textContent).pathname.slice(1));
+  assert.ok(files.has(path) || files.has(path + 'index.html'), loc.textContent);
+}
+urls.window.close();
+for (const { id, width } of Object.values(require('../lib/covers.json'))) {
+  for (const size of width > 640 ? [480, width] : [width]) {
+    assert.ok(files.has(`img/covers/${id}-${size}.webp`), id);
+  }
+}
+for (const path of files) {
+  if (!path.endsWith('.html') || /^(game|novel)\//.test(path)) continue;
+  const page = output(path);
+  if (page.includes('class="math ')) assert.ok(page.includes('/mathjax.js'), path);
+  for (const [, asset] of page.matchAll(/(?:src|href)="\/((?:js|css|img|icons|images)\/[^"?#]+)/g)) {
+    assert.ok(files.has(decodeURIComponent(asset)), path + ' → ' + asset);
+  }
+}

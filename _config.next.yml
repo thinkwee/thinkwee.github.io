@@ -5,7 +5,7 @@ menu:
   home: / || fa fa-home
   about: /about/ || fa fa-user
   archives: /archives/ || fa fa-archive
-  iAgents: /iagents/ || fa fa-robot
+  iAgents: https://thinkwee.top/iagents/ || fa fa-robot
   DDRBench: https://thinkwee.notion.site/ddrbench || fa-solid fa-user-secret
   NOVER: https://huggingface.co/spaces/thinkwee/NOVER || fa fa-wind
   HiMe: https://github.com/thinkwee/hime || fa fa-heartbeat
@@ -17,6 +17,7 @@ avatar:
   rounded: true
   rotated: true
 social:
+  RSS: /rss.xml || fa fa-rss
   GitHub: https://github.com/thinkwee || fab fa-github
   E-Mail: mailto:thinkwee2767@gmail.com || fa fa-envelope
   Twitter: https://twitter.com/thinkwee2767 || fab fa-twitter
@@ -66,36 +67,7 @@ github_banner:
   enable: true
   permalink: https://github.com/thinkwee
 font:
-  enable: true
-  host: https://fonts.loli.net
-  global:
-    external: true
-    family: Noto Serif SC
-    size: 0.8
-  title:
-    external: true
-    family: Noto Serif SC
-    size: null
-  headings:
-    external: true
-    family: Noto Serif SC
-    size: null
-  posts:
-    external: true
-    family: Noto Serif SC
-  codes:
-    external: true
-    family: Noto Serif SC
-pdf:
-  enable: true
-  height: 500px
-mermaid:
-  enable: true
-  theme:
-    light: default
-    dark: dark
-refplus:
-  tippy: true
+  enable: false
 math:
   every_page: true
   mathjax:
@@ -103,33 +75,13 @@ math:
     tags: none
 mediumzoom: true
 pangu: true
-quicklink:
-  enable: true
-  home: false
-  archive: false
-  delay: true
-  timeout: 3000
-  priority: true
 motion:
-  enable: true
-  async: true
-  duration: 50
-  transition:
-    menu_item: fadeInDown
-    post_block: fadeIn
-    post_header: fadeInDown
-    post_body: fadeInDown
-    coll_header: fadeInLeft
-    sidebar: fadeInUp
+  enable: false
 addtoany:
   enable: true
   buttons:
     - facebook
     - twitter
-google_analytics:
-  tracking_id: UA-96114782-1
-  only_pageview: false
-  measure_protocol_api_secret: null
 busuanzi_count:
   enable: true
   total_visitors: false

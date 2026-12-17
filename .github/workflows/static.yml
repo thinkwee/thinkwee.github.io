@@ -1,4 +1,4 @@
-name: Validate Hexo and publish Pages
+name: Validate Hexo
 
 on:
   push:
@@ -24,25 +24,3 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y pandoc
       - run: npm ci
       - run: npm test
-      - uses: actions/upload-pages-artifact@v5
-        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/hexo'
-        with:
-          path: public
-
-  deploy:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/hexo'
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    concurrency:
-      group: pages
-      cancel-in-progress: false
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/configure-pages@v6
-      - uses: actions/deploy-pages@v5
-        id: deployment

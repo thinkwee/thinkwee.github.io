@@ -14,3 +14,32 @@
 
 .lang-content[hidden]
   display: none
+
+body, .site-title, .post-body, .post-title, .post-body :is(h1,h2,h3,h4,h5,h6)
+  font-family: 'Noto Serif SC', 'Songti SC', 'Source Han Serif SC', Georgia, serif
+
+.post-body img[width][height]
+  height: auto
+
+.skip-content
+  position: fixed
+  top: 8px
+  left: 8px
+  padding: 8px 14px
+  background: white
+  color: #222
+  z-index: 9999
+  transform: translateY(-150%)
+  &:focus
+    transform: none
+
+:focus-visible
+  outline: 2px solid #1763aa
+  outline-offset: 3px
+
+@media (prefers-reduced-motion: reduce)
+  *, *::before, *::after
+    animation-duration: 0.01ms !important
+    animation-iteration-count: 1 !important
+    transition-duration: 0.01ms !important
+    scroll-behavior: auto !important

@@ -35,6 +35,7 @@ skip_render:
   - baidu_verify_code-tcgBaZGbAl.html
   - novel/**
   - game/**
+  - icons/**
 
 # Writing
 new_post_name: :title.md # File name of new posts
@@ -75,6 +76,7 @@ index_generator:
 default_category: uncategorized
 category_map:
 tag_map:
+  llm: LLM
 
 # Metadata elements
 ## https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta
@@ -112,10 +114,9 @@ refplus:
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
-- type: git
+- type: site_git
   repo: git@github.com:thinkwee/thinkwee.github.io.git
   branch: master
-- type: baidu_url_submitter
 
 baidusitemap:
   path: baidusitemap.xml
@@ -135,3 +136,9 @@ baidu_url_submit:
 pandoc:
   args: [--from=markdown-smart, --to=html-smart, --mathjax]
   timeout: 30000
+
+feed:
+  type: rss2
+  path: rss.xml
+  limit: 20
+  content: false

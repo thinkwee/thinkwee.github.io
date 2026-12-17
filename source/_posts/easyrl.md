@@ -18,7 +18,7 @@ rl study note, minimalist style
 
 *   Q-learning
 *   Sarsa
-*   Sarsa($\lambda$)
+*   Sarsa(λ)
 *   DQN
 *   Double DQN
 *   DQN with Prioritized Experience replay

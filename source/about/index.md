@@ -3,10 +3,6 @@ comments: false
 html: true
 ---
 
-<!-- Firebase SDK -->
-<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
-
 <!-- Initialize Firebase and PV counter -->
 <script>
   var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -49,9 +45,14 @@ html: true
     io.observe(el);
   }
 
-  // Wait for DOM to be fully loaded
-  document.addEventListener('DOMContentLoaded', function() {
-    // Your web app's Firebase configuration
+  // Avoid production writes during previews. The counter is independent of rendering.
+  window.addEventListener('load', async () => {
+    const counter = document.querySelector('.pv-counter');
+    if (!counter) return;
+    if (location.hostname !== 'thinkwee.top') {
+      counter.hidden = true;
+      return;
+    }
     const firebaseConfig = {
       databaseURL: "https://blog-a38f5-default-rtdb.asia-southeast1.firebasedatabase.app",
       projectId: "blog-a38f5",
@@ -62,46 +63,28 @@ html: true
       appId: "1:1091568780806:web:774c32a22ef91802d92587"
     };
 
-    // Initialize Firebase
-    firebase.initializeApp(firebaseConfig);
-
-    // Get a reference to the page views - update to match your database structure
-    const pvRef = firebase.database().ref('pageViews');
-
-    // Display page views: count up from 0 once the counter is visible AND the real
-    // committed value has arrived, then reflect later live updates directly.
-    const pageViewsElement = document.getElementById('page-views');
-    let pvValue = 0;
-    let pvVisible = false;
-    let pvStarted = false;
-
-    function tryStartPv() {
-      if (pvStarted || !pvVisible || !pvValue || !pageViewsElement) return;
-      pvStarted = true;
-      animateCount(pageViewsElement, pvValue, 6000);
-    }
-
-    whenVisible(pageViewsElement, function () { pvVisible = true; tryStartPv(); });
-
-    // Increment, then animate to the COMMITTED server value. We must use the
-    // transaction's completion snapshot, not `.on('value')`: the SDK fires an
-    // optimistic local event (10000 default + 1 = 10001) before fetching the real
-    // value, and animating to that stale number is what showed "10001".
-    pvRef.transaction(
-      (currentViews) => (currentViews || 10000) + 1,
-      (error, committed, snapshot) => {
-        if (snapshot) {
-          pvValue = snapshot.val() || 0;
-          tryStartPv();
-        }
+    const el = counter.querySelector('#page-views');
+    try {
+      const [{ initializeApp }, { getDatabase, ref, runTransaction, onValue }] = await Promise.all([
+        import('https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js'),
+        import('https://www.gstatic.com/firebasejs/13.5.1/firebase-database.js')
+      ]);
+      const pv = ref(getDatabase(initializeApp(firebaseConfig)), 'pageViews');
+      const result = await runTransaction(pv, value => (value ?? 10000) + 1, { applyLocally: false });
+      if (!result.committed) {
+        counter.hidden = true;
+        return;
       }
-    );
-
-    // Reflect live updates from other visitors, but only after the count-up began.
-    pvRef.on('value', (snapshot) => {
-      if (!pvStarted) return;
-      if (pageViewsElement) pageViewsElement.textContent = snapshot.val() || 0;
-    });
+      whenVisible(el, () => {
+        const total = result.snapshot.val();
+        animateCount(el, total, 6000);
+        setTimeout(() => onValue(pv, snapshot => {
+          el.textContent = snapshot.val() ?? total;
+        }), prefersReducedMotion ? 0 : 6000);
+      });
+    } catch {
+      counter.hidden = true;
+    }
   });
 
   document.addEventListener('DOMContentLoaded', function() {
@@ -207,16 +190,7 @@ html: true
         })
         .catch(function(err) {
           console.warn('Failed to fetch stars for ' + repo + ':', err.message);
-          // Use fallback values if available
-          var fallbackValue;
-          if (repo === 'OpenBMB/ChatDev') {
-            fallbackValue = 28000;
-          } else if (repo === 'thinkwee/AgentsMeetRL') {
-            fallbackValue = 490;
-          } else {
-            fallbackValue = 'N/A';
-          }
-          showStars(el, repo, fallbackValue, 'github-stars-fallback', 'Cached data (API rate limited) - Click to view star history');
+          showStars(el, repo, 'N/A', 'github-stars-fallback', 'GitHub unavailable - Click to view star history');
         })
         .finally(function() {
           pendingRequests--;
@@ -239,14 +213,12 @@ html: true
       }
 
       // Add to request queue
-      requestQueue.push({ repo: repo, el: el });
+      whenVisible(el, function () {
+        requestQueue.push({ repo: repo, el: el });
+        processQueue();
+      });
     });
 
-    // Start processing queue
-    processQueue();
-    if (requestQueue.length > 0) {
-      setTimeout(processQueue, 1000);
-    }
   });
 </script>
 
@@ -986,7 +958,7 @@ html: true
 </style>
 
 <div class="about-hero">
-<img src="/img/about_hero.webp" alt="About Me">
+<img src="/img/about_hero.webp" width="1200" height="676" alt="About Me">
 <p>Fun Fact: My giraffe icon isn't random - I actually have a long neck!</p>
 <p>See for yourself and meet other talented researchers on our <a href="https://kclnlp.github.io/team.html" target="_blank" rel="noopener">KCLNLP team page</a>.</p>
 <p class="about-findme">You can find this guy via</p>

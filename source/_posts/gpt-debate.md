@@ -6,8 +6,8 @@ categories: NLP
 tags:
 
 - GPT
-- NLP
-- LLM
+- nlp
+- llm
 mathjax: true
 html: true
 
